@@ -237,9 +237,16 @@ html[data-theme="dark"] .jfp-container {
 
     <article class="jfp-card">
 
-      <div class="jfp-cover">
-        <span>BOOST</span>
-      </div>
+     <a class="jfp-cover"
+   href="{{ '/projects/boost-75w/' | relative_url }}"
+   style="background: #ffffff;">
+
+  <img
+    src="{{ '/assets/img/boost_3d.png' | relative_url }}"
+    alt="Convertidor Boost 75 W"
+    style="object-fit: contain;">
+
+</a>
 
       <div class="jfp-body">
 
