@@ -1,18 +1,10 @@
 
 ---
-layout: about
+layout: page
 title: Inicio
 permalink: /
 nav: true
-profile: false
-selected_papers: false
-social: false
-announcements:
-  enabled: false
-latest_posts:
-  enabled: false
 ---
-
 <style>
 :root {
   --global-theme-color: #2563eb;
