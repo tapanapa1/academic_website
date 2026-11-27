@@ -5,9 +5,11 @@
 </style> <link rel="stylesheet" href="/academic_website/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/academic_website/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%A1&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/academic_website/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://tapanapa1.github.io/academic_website/"> <script src="/academic_website/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/academic_website/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
     initTheme();
   </script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item active"> <a class="nav-link" href="/academic_website/">Inicio <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/academic_website/projects/">Proyectos </a> </li> <li class="nav-item "> <a class="nav-link" href="/academic_website/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Inicio</h1> <p class="post-description"></p> </header> <article> <style>
-  .post-header {
+
+.post-header {
   display: none !important;
 }
+
 :root {
   --global-theme-color: #2563eb;
   --global-hover-color: #17365d;
@@ -38,6 +40,8 @@ html[data-theme="dark"] .jf-portfolio {
   --jf-soft: #1e293b;
   --jf-border: #334155;
 }
+
+/* PRESENTACION PRINCIPAL */
 
 .jf-hero {
   display: grid;
@@ -94,6 +98,8 @@ html[data-theme="dark"] .jf-portfolio {
   margin-top: 10px;
 }
 
+/* BOTONES */
+
 .jf-buttons {
   display: flex;
   flex-wrap: wrap;
@@ -122,6 +128,8 @@ html[data-theme="dark"] .jf-portfolio {
   border: 1px solid #93c5fd;
 }
 
+/* INDICADORES */
+
 .jf-stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -149,6 +157,8 @@ html[data-theme="dark"] .jf-portfolio {
   color: var(--jf-text);
 }
 
+/* SECCIONES */
+
 .jf-section {
   margin: 36px 0;
 }
@@ -161,6 +171,8 @@ html[data-theme="dark"] .jf-portfolio {
   padding-bottom: 10px;
   margin-bottom: 22px;
 }
+
+/* COMPETENCIAS */
 
 .jf-grid {
   display: grid;
@@ -221,17 +233,80 @@ html[data-theme="dark"] .jf-portfolio {
   border-radius: 5px;
 }
 
+/* PROYECTOS DESTACADOS */
+
+.jf-project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
 .jf-project {
   border-top: 4px solid #2563eb;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding: 16px;
 }
 
 .jf-project-number {
-  color: #2563eb;
+  color: var(--global-theme-color);
   font-size: 11px;
   letter-spacing: 1px;
   font-weight: 700;
   margin-bottom: 10px;
 }
+
+.jf-project-image {
+  display: block;
+  width: 100%;
+  height: 180px;
+  background: #10243e;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.jf-project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.jf-project h3 {
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.jf-project h3 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.jf-project .jf-tags {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.jf-project-button {
+  display: block;
+  text-align: center;
+  margin-top: 18px;
+}
+
+.jf-project-button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.jf-project a:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: -3px;
+}
+
+/* CONTACTO */
 
 .jf-contact {
   background: var(--jf-soft);
@@ -255,7 +330,18 @@ html[data-theme="dark"] .jf-portfolio {
   color: var(--global-theme-color) !important;
 }
 
+/* ADAPTACION A CELULARES */
+
+@media (max-width: 850px) {
+
+  .jf-project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
 @media (max-width: 650px) {
+
   .jf-hero {
     grid-template-columns: 1fr;
     padding: 25px;
@@ -272,15 +358,19 @@ html[data-theme="dark"] .jf-portfolio {
     justify-content: center;
   }
 
-  .jf-stats {
+  .jf-stats,
+  .jf-grid,
+  .jf-project-grid {
     grid-template-columns: 1fr;
   }
 
-  .jf-grid {
-    grid-template-columns: 1fr;
+  .jf-project-image {
+    height: 240px;
   }
+
 }
-</style> <div class="jf-portfolio"> <section class="jf-hero"> <div> <div class="jf-eyebrow"> PORTAFOLIO PROFESIONAL </div> <h1>Jhonnathan Franco Martínez</h1> <div class="jf-subtitle"> Ingeniería Electrónica </div> <p> Más de 15 años de experiencia en telecomunicaciones e infraestructura de fibra óptica. </p> <p> Sistemas embebidos, electrónica de potencia, control automático y desarrollo de soluciones tecnológicas. </p> <div class="jf-buttons"> <a class="jf-button" href="/academic_website/projects/"> Explorar proyectos </a> <a class="jf-button jf-button-outline" href="/academic_website/cv/"> Currículum </a> </div> </div> <div class="jf-photo"> <img src="/academic_website/assets/img/prof_pic.jpg" alt="Fotografía de Jhonnathan Franco Martínez"> <div class="jf-location"> Medellín, Antioquia, Colombia </div> </div> </section> <div class="jf-stats"> <div class="jf-stat"> <strong>15+</strong> <span>Años de experiencia</span> </div> <div class="jf-stat"> <strong>ITM</strong> <span>Ingeniería Electrónica</span> </div> <div class="jf-stat"> <strong>FTTH / GPON</strong> <span>Telecomunicaciones</span> </div> </div> <section class="jf-section"> <h2>Sobre mí</h2> <p> Soy estudiante de Ingeniería Electrónica del Instituto Tecnológico Metropolitano (ITM), con más de 15 años de experiencia profesional en el sector de las telecomunicaciones. </p> <p> Mi trayectoria comprende actividades técnicas, supervisión y coordinación de infraestructura de fibra óptica y redes de telecomunicaciones. </p> <p> Complemento mi experiencia profesional con conocimientos en diseño electrónico, sistemas embebidos, electrónica de potencia, automatización, control automático y diseño digital. </p> <p> Mi objetivo es integrar la experiencia de campo con el desarrollo de soluciones tecnológicas confiables y eficientes, mediante el diseño, modelado, simulación e implementación de sistemas de ingeniería. </p> </section> <section class="jf-section"> <h2>Competencias técnicas</h2> <div class="jf-grid"> <div class="jf-card"> <span class="jf-icon">TEL</span> <h3>Telecomunicaciones</h3> <p> Infraestructura de fibra óptica, diagnóstico de redes y coordinación de actividades técnicas. </p> <div class="jf-tags"> <span class="jf-tag">FTTH</span> <span class="jf-tag">GPON</span> <span class="jf-tag">Fibra óptica</span> </div> </div> <div class="jf-card"> <span class="jf-icon">PWR</span> <h3>Electrónica de potencia</h3> <p> Diseño y análisis de convertidores, circuitos electrónicos y sistemas de conversión de energía. </p> <div class="jf-tags"> <span class="jf-tag">DC-DC</span> <span class="jf-tag">PCB</span> <span class="jf-tag">PSIM</span> <span class="jf-tag">Inversores</span> </div> </div> <div class="jf-card"> <span class="jf-icon">EMB</span> <h3>Sistemas embebidos</h3> <p> Programación de microcontroladores, adquisición de señales, sensores y diseño de sistemas digitales. </p> <div class="jf-tags"> <span class="jf-tag">ESP32</span> <span class="jf-tag">Arduino</span> <span class="jf-tag">C/C++</span> <span class="jf-tag">FPGA</span> <span class="jf-tag">VHDL</span> </div> </div> <div class="jf-card"> <span class="jf-icon">CTRL</span> <h3>Control automático</h3> <p> Modelado matemático, identificación de sistemas dinámicos y diseño de controladores. </p> <div class="jf-tags"> <span class="jf-tag">MATLAB</span> <span class="jf-tag">Simulink</span> <span class="jf-tag">PI</span> <span class="jf-tag">PID</span> </div> </div> </div> </section> <section class="jf-section"> <h2>Proyectos destacados</h2> <div class="jf-grid"> <div class="jf-card jf-project"> <div class="jf-project-number"> PROYECTO 01 </div> <a href="/academic_website/projects/boost-75w/"> <img src="/academic_website/assets/img/boost_3d.png" alt="Convertidor Boost 75 W" style="width: 100%; height: 180px; object-fit: contain; background: #ffffff; border-radius: 8px; margin-bottom: 15px;"> </a> <h3> <a href="/academic_website/projects/boost-75w/" style="color: inherit; text-decoration: none;"> Convertidor DC-DC Boost de 75 W </a> </h3> <a class="jf-button" href="/academic_website/projects/boost-75w/" style="margin-bottom: 15px;"> Ver proyecto completo → </a> <p> Diseño e implementación de un convertidor elevador de 12 V a 36 V, con control PI en cascada y regulación digital mediante ESP32. </p> <div class="jf-tags"> <span class="jf-tag">ESP32</span> <span class="jf-tag">Control PI</span> <span class="jf-tag">75 W</span> <span class="jf-tag">MATLAB</span> </div> </div> <div class="jf-card jf-project"> <div class="jf-project-number"> PROYECTO 02 </div> <a href="/academic_website/projects/fpga-concentrese/"> <img src="/academic_website/assets/img/fpga_memorizacion.jpg" alt="Juego de memoria en FPGA" style="width: 100%; height: 180px; object-fit: contain; background: #10243e; border-radius: 8px; margin-bottom: 15px;"> </a> <h3> <a href="/academic_website/projects/fpga-concentrese/" style="color: inherit; text-decoration: none;"> Juego de memoria en FPGA </a> </h3> <a class="jf-button" href="/academic_website/projects/fpga-concentrese/" style="margin-bottom: 15px;"> Ver proyecto completo → </a> <p> Implementación de un sistema digital interactivo con salida VGA, máquinas de estados y generación pseudoaleatoria de parejas. </p> <div class="jf-tags"> <span class="jf-tag">VHDL</span> <span class="jf-tag">Vivado</span> <span class="jf-tag">FSM</span> <span class="jf-tag">LFSR</span> </div> </div> <div class="jf-card jf-project"> <div class="jf-project-number"> PROYECTO 03 </div> <h3>Levitación neumática</h3> <p> Identificación y control de un sistema de levitación de una esfera mediante flujo de aire y medición de posición. </p> <div class="jf-tags"> <span class="jf-tag">Arduino</span> <span class="jf-tag">PID</span> <span class="jf-tag">MATLAB</span> <span class="jf-tag">VL53L0X</span> </div> </div> <div class="jf-card jf-project"> <div class="jf-project-number"> PROYECTO 04 </div> <h3>Infraestructura de fibra óptica</h3> <p> Recuperación, diagnóstico y documentación de infraestructura de fibra óptica en un entorno institucional. </p> <div class="jf-tags"> <span class="jf-tag">Fibra óptica</span> <span class="jf-tag">Redes</span> <span class="jf-tag">Infraestructura</span> </div> </div> </div> <div class="jf-buttons"> <a class="jf-button" href="/academic_website/projects/"> Ver todos los proyectos </a> </div> </section> <section class="jf-section"> <h2>Formación académica</h2> <div class="jf-card"> <span class="jf-icon">ITM</span> <h3>Ingeniería Electrónica</h3> <p> Instituto Tecnológico Metropolitano — ITM </p> <p> Medellín, Colombia | En curso </p> </div> </section> <section class="jf-section"> <h2>Contacto profesional</h2> <div class="jf-contact"> <h3>Conectemos</h3> <p> Disponible para oportunidades profesionales y colaboración en proyectos de ingeniería y desarrollo tecnológico. </p> <p> Medellín, Antioquia, Colombia </p> <a href="https://github.com/tapanapa1" target="_blank" rel="noopener noreferrer"> Mi perfil de GitHub </a> </div> </section> </div> </article> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Jhonnathan Franco Martínez. Jhonnathan Franco Martínez · Medellín, Colombia. Sitio desarrollado con <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> y alojado en GitHub Pages. </div> </footer> <script>
+
+</style> <div class="jf-portfolio"> <section class="jf-hero"> <div> <div class="jf-eyebrow"> PORTAFOLIO PROFESIONAL </div> <h1>Jhonnathan Franco Martínez</h1> <div class="jf-subtitle"> Ingeniería Electrónica </div> <p> Más de 15 años de experiencia en telecomunicaciones e infraestructura de fibra óptica. </p> <p> Sistemas embebidos, electrónica de potencia, control automático y desarrollo de soluciones tecnológicas. </p> <div class="jf-buttons"> <a class="jf-button" href="/academic_website/projects/"> Explorar proyectos </a> <a class="jf-button jf-button-outline" href="/academic_website/cv/"> Currículum </a> </div> </div> <div class="jf-photo"> <img src="/academic_website/assets/img/prof_pic.jpg" alt="Fotografía de Jhonnathan Franco Martínez"> <div class="jf-location"> Medellín, Antioquia, Colombia </div> </div> </section> <div class="jf-stats"> <div class="jf-stat"> <strong>15+</strong> <span>Años de experiencia</span> </div> <div class="jf-stat"> <strong>ITM</strong> <span>Ingeniería Electrónica</span> </div> <div class="jf-stat"> <strong>FTTH / GPON</strong> <span>Telecomunicaciones</span> </div> </div> <section class="jf-section"> <h2>Sobre mí</h2> <p> Soy estudiante de Ingeniería Electrónica del Instituto Tecnológico Metropolitano (ITM), con más de 15 años de experiencia profesional en el sector de las telecomunicaciones. </p> <p> Mi trayectoria comprende actividades técnicas, supervisión y coordinación de infraestructura de fibra óptica y redes de telecomunicaciones. </p> <p> Complemento mi experiencia profesional con conocimientos en diseño electrónico, sistemas embebidos, electrónica de potencia, automatización, control automático y diseño digital. </p> <p> Mi objetivo es integrar la experiencia de campo con el desarrollo de soluciones tecnológicas confiables y eficientes, mediante el diseño, modelado, simulación e implementación de sistemas de ingeniería. </p> </section> <section class="jf-section"> <h2>Competencias técnicas</h2> <div class="jf-grid"> <div class="jf-card"> <span class="jf-icon">TEL</span> <h3>Telecomunicaciones</h3> <p> Infraestructura de fibra óptica, diagnóstico de redes y coordinación de actividades técnicas. </p> <div class="jf-tags"> <span class="jf-tag">FTTH</span> <span class="jf-tag">GPON</span> <span class="jf-tag">Fibra óptica</span> </div> </div> <div class="jf-card"> <span class="jf-icon">PWR</span> <h3>Electrónica de potencia</h3> <p> Diseño y análisis de convertidores, circuitos electrónicos y sistemas de conversión de energía. </p> <div class="jf-tags"> <span class="jf-tag">DC-DC</span> <span class="jf-tag">PCB</span> <span class="jf-tag">PSIM</span> <span class="jf-tag">Inversores</span> </div> </div> <div class="jf-card"> <span class="jf-icon">EMB</span> <h3>Sistemas embebidos</h3> <p> Programación de microcontroladores, adquisición de señales, sensores y diseño de sistemas digitales. </p> <div class="jf-tags"> <span class="jf-tag">ESP32</span> <span class="jf-tag">Arduino</span> <span class="jf-tag">C/C++</span> <span class="jf-tag">FPGA</span> <span class="jf-tag">VHDL</span> </div> </div> <div class="jf-card"> <span class="jf-icon">CTRL</span> <h3>Control automático</h3> <p> Modelado matemático, identificación de sistemas dinámicos y diseño de controladores. </p> <div class="jf-tags"> <span class="jf-tag">MATLAB</span> <span class="jf-tag">Simulink</span> <span class="jf-tag">PI</span> <span class="jf-tag">PID</span> </div> </div> </div> </section> <section class="jf-section"> <h2>Proyectos destacados</h2> <div class="jf-project-grid"> <article class="jf-card jf-project"> <div class="jf-project-number"> PROYECTO 01 </div> <a class="jf-project-image" href="/academic_website/projects/boost-75w/" style="background:#ffffff;"> <img src="/academic_website/assets/img/boost_3d.png" alt="Convertidor Boost de 75 W" loading="lazy"> </a> <h3> <a href="/academic_website/projects/boost-75w/"> Convertidor DC-DC Boost de 75 W </a> </h3> <p> Diseño e implementación de un convertidor elevador de 12 V a 36 V con control PI en cascada y regulación digital mediante ESP32. </p> <div class="jf-tags"> <span class="jf-tag">ESP32</span> <span class="jf-tag">Control PI</span> <span class="jf-tag">75 W</span> <span class="jf-tag">MATLAB</span> </div> <a class="jf-button jf-project-button" href="/academic_website/projects/boost-75w/"> Ver proyecto completo → </a> </article> <article class="jf-card jf-project"> <div class="jf-project-number"> PROYECTO 02 </div> <a class="jf-project-image" href="/academic_website/projects/fpga-concentrese/"> <img src="/academic_website/assets/img/fpga_memorizacion.jpg" alt="Juego de memoria en FPGA" loading="lazy"> </a> <h3> <a href="/academic_website/projects/fpga-concentrese/"> Juego de memoria en FPGA </a> </h3> <p> Implementación de un sistema digital interactivo con salida VGA, máquinas de estados y generación pseudoaleatoria de parejas. </p> <div class="jf-tags"> <span class="jf-tag">VHDL</span> <span class="jf-tag">Vivado</span> <span class="jf-tag">FSM</span> <span class="jf-tag">LFSR</span> </div> <a class="jf-button jf-project-button" href="/academic_website/projects/fpga-concentrese/"> Ver proyecto completo → </a> </article> <article class="jf-card jf-project"> <div class="jf-project-number"> PROYECTO 03 </div> <a class="jf-project-image" href="/academic_website/projects/levitacion-neumatica/"> <img src="/academic_website/assets/img/levitacion_montaje.jpg" alt="Sistema de levitación neumática" loading="lazy"> </a> <h3> <a href="/academic_website/projects/levitacion-neumatica/"> Sistema de levitación neumática </a> </h3> <p> Identificación experimental, modelado matemático y control PID con prealimentación para regular la posición de una esfera mediante flujo de aire. </p> <div class="jf-tags"> <span class="jf-tag">Arduino</span> <span class="jf-tag">PID</span> <span class="jf-tag">MATLAB</span> <span class="jf-tag">VL53L0X</span> </div> <a class="jf-button jf-project-button" href="/academic_website/projects/levitacion-neumatica/"> Ver proyecto completo → </a> </article> </div> <div class="jf-buttons"> <a class="jf-button" href="/academic_website/projects/"> Ver todos los proyectos → </a> </div> </section> <section class="jf-section"> <h2>Formación académica</h2> <div class="jf-card"> <span class="jf-icon">ITM</span> <h3>Ingeniería Electrónica</h3> <p> Instituto Tecnológico Metropolitano — ITM </p> <p> Medellín, Colombia | En curso </p> </div> </section> <section class="jf-section"> <h2>Contacto profesional</h2> <div class="jf-contact"> <h3>Conectemos</h3> <p> Disponible para oportunidades profesionales y colaboración en proyectos de ingeniería y desarrollo tecnológico. </p> <p> Medellín, Antioquia, Colombia </p> <div class="jf-buttons" style="justify-content:center;"> <a class="jf-button" href="https://github.com/tapanapa1" target="_blank" rel="noopener noreferrer"> Mi perfil de GitHub </a> <a class="jf-button" href="/academic_website/cv/"> Consultar currículum </a> </div> </div> </section> </div> </article> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Jhonnathan Franco Martínez. Jhonnathan Franco Martínez · Medellín, Colombia. Sitio desarrollado con <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> y alojado en GitHub Pages. </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
