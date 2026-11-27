@@ -1,9 +1,16 @@
 
 ---
-layout: page
+layout: about
 title: Inicio
 permalink: /
-nav: false
+nav: true
+profile: false
+selected_papers: false
+social: false
+announcements:
+  enabled: false
+latest_posts:
+  enabled: false
 ---
 
 <style>
