@@ -8,6 +8,11 @@ nav_order: 1
 ---
 
 <style>
+
+.post-header {
+  display: none !important;
+}
+
 :root {
   --global-theme-color: #2563eb;
   --global-hover-color: #17365d;
@@ -36,7 +41,7 @@ html[data-theme="dark"] .jfp-container {
   --jfp-border: #334155;
 }
 
-/* ENCABEZADO */
+/* ENCABEZADO PRINCIPAL */
 
 .jfp-hero {
   background: linear-gradient(135deg, #10243e, #17365d);
@@ -67,14 +72,16 @@ html[data-theme="dark"] .jfp-container {
   margin: 0;
 }
 
-/* CUADRICULA DE PROYECTOS */
+/* DISTRIBUCION DE PROYECTOS */
 
 .jfp-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
   margin-bottom: 40px;
 }
+
+/* TARJETAS */
 
 .jfp-card {
   background: var(--jfp-card);
@@ -83,42 +90,37 @@ html[data-theme="dark"] .jfp-container {
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  position: relative;
   transition: transform 0.25s, box-shadow 0.25s;
 }
 
 .jfp-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  border-color: #2563eb;
 }
 
-/* PORTADA DE CADA PROYECTO */
+/* PORTADAS */
 
 .jfp-cover {
-  height: 160px;
-  background: linear-gradient(135deg, #10243e, #245388);
+  height: 220px;
+  background: #10243e;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
 }
 
-.jfp-cover span {
-  color: #bfdbfe;
-  font-size: 36px;
-  font-weight: 700;
-  letter-spacing: 4px;
-}
-
 .jfp-cover img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
 }
 
-/* CONTENIDO DE LAS TARJETAS */
+/* CONTENIDO */
 
 .jfp-body {
-  padding: 22px;
+  padding: 20px;
   display: flex;
   flex-direction: column;
   flex: 1;
@@ -134,10 +136,15 @@ html[data-theme="dark"] .jfp-container {
 
 .jfp-card h2 {
   color: var(--jfp-heading);
-  font-size: 21px;
+  font-size: 20px;
   font-weight: 700;
   line-height: 1.4;
   margin: 0 0 10px;
+}
+
+.jfp-card h2 a {
+  color: inherit;
+  text-decoration: none;
 }
 
 .jfp-category {
@@ -169,7 +176,7 @@ html[data-theme="dark"] .jfp-container {
   border: 1px solid var(--jfp-border);
   color: var(--jfp-text);
   font-size: 11px;
-  padding: 4px 10px;
+  padding: 4px 9px;
   border-radius: 5px;
 }
 
@@ -187,14 +194,51 @@ html[data-theme="dark"] .jfp-container {
   border-radius: 5px;
 }
 
-.jfp-development {
-  background: #fef3c7;
-  color: #92400e;
+/* BOTONES DE NAVEGACION */
+
+.jfp-button {
+  display: block;
+  background: #2563eb;
+  color: #ffffff !important;
+  padding: 12px;
+  margin-top: 16px;
+  border-radius: 7px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none !important;
 }
 
-/* DISENO PARA CELULARES */
+.jfp-button:hover {
+  background: #1d4ed8;
+}
 
-@media (max-width: 650px) {
+/* PERMITIR CLIC EN TODA LA TARJETA */
+
+.jfp-button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.jfp-card a:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: -3px;
+}
+
+/* ADAPTACION A TABLETAS Y CELULARES */
+
+@media (max-width: 850px) {
+
+  .jfp-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+@media (max-width: 600px) {
+
   .jfp-grid {
     grid-template-columns: 1fr;
   }
@@ -204,8 +248,9 @@ html[data-theme="dark"] .jfp-container {
   }
 
   .jfp-cover {
-    height: 140px;
+    height: 240px;
   }
+
 }
 
 </style>
@@ -223,41 +268,38 @@ html[data-theme="dark"] .jfp-container {
     <h1>Proyectos de ingeniería</h1>
 
     <p>
-      Diseño, modelado matemático, simulación,
-      implementación y validación de soluciones
-      tecnológicas en electrónica, telecomunicaciones,
-      sistemas embebidos y control automático.
+      Selección de proyectos académicos y experimentales
+      en electrónica de potencia, sistemas embebidos,
+      diseño digital y control automático.
     </p>
 
   </section>
 
   <div class="jfp-grid">
 
-    <!-- PROYECTO 01 -->
+    <!-- PROYECTO 01: BOOST -->
 
     <article class="jfp-card">
 
-     <a class="jfp-cover"
-   href="{{ '/projects/boost-75w/' | relative_url }}"
-   style="background: #ffffff;">
+      <a class="jfp-cover"
+         href="{{ '/projects/boost-75w/' | relative_url }}"
+         style="background:#ffffff;">
 
-  <img
-    src="{{ '/assets/img/boost_3d.png' | relative_url }}"
-    alt="Convertidor Boost 75 W"
-    style="object-fit: contain;">
+        <img
+          src="{{ '/assets/img/boost_3d.png' | relative_url }}"
+          alt="Convertidor Boost de 75 W">
 
-</a>
+      </a>
 
       <div class="jfp-body">
 
         <div class="jfp-number">PROYECTO 01</div>
 
-      <h2>
-  <a href="{{ '/projects/boost-75w/' | relative_url }}"
-     style="color: inherit; text-decoration: none;">
-    Convertidor DC-DC Boost de 75 W
-  </a>
-</h2>
+        <h2>
+          <a href="{{ '/projects/boost-75w/' | relative_url }}">
+            Convertidor DC-DC Boost de 75 W
+          </a>
+        </h2>
 
         <div class="jfp-category">
           Electrónica de potencia
@@ -271,338 +313,136 @@ html[data-theme="dark"] .jfp-container {
         </p>
 
         <div class="jfp-tags">
+
           <span class="jfp-tag">ESP32</span>
           <span class="jfp-tag">MATLAB</span>
           <span class="jfp-tag">PSIM</span>
           <span class="jfp-tag">Control PI</span>
           <span class="jfp-tag">PCB</span>
+
         </div>
 
         <span class="jfp-status">
-  Prototipo implementado
-</span>
+          Prototipo implementado
+        </span>
 
-<a href="{{ '/projects/boost-75w/' | relative_url }}"
-   style="display: block;
-          background: #2563eb;
-          color: #ffffff !important;
-          padding: 12px;
-          margin-top: 15px;
-          border-radius: 7px;
-          text-align: center;
-          font-weight: 600;
-          text-decoration: none;">
-  Ver proyecto completo →
-</a>
+        <a class="jfp-button"
+           href="{{ '/projects/boost-75w/' | relative_url }}">
+          Ver proyecto completo →
+        </a>
 
       </div>
 
     </article>
 
-    <!-- PROYECTO 02 -->
-
-<article class="jfp-card">
-
-  <a class="jfp-cover"
-     href="{{ '/projects/fpga-concentrese/' | relative_url }}"
-     style="background: #10243e;">
-
-    <img
-      src="{{ '/assets/img/fpga_memorizacion.jpg' | relative_url }}"
-      alt="Juego de memoria en FPGA"
-      style="object-fit: contain;">
-
-  </a>
-
-  <div class="jfp-body">
-
-    <div class="jfp-number">PROYECTO 02</div>
-
-    <h2>
-      <a href="{{ '/projects/fpga-concentrese/' | relative_url }}"
-         style="color: inherit; text-decoration: none;">
-        Juego de memoria en FPGA
-      </a>
-    </h2>
-
-    <div class="jfp-category">
-      Diseño digital
-    </div>
-
-    <p class="jfp-description">
-      Desarrollo de un juego interactivo de memoria
-      mediante FPGA, salida VGA, máquinas de estados,
-      temporizadores y generación pseudoaleatoria
-      de parejas mediante LFSR.
-    </p>
-
-    <div class="jfp-tags">
-      <span class="jfp-tag">VHDL</span>
-      <span class="jfp-tag">Vivado</span>
-      <span class="jfp-tag">VGA</span>
-      <span class="jfp-tag">FSM</span>
-      <span class="jfp-tag">LFSR</span>
-    </div>
-
-    <span class="jfp-status">
-      Implementado
-    </span>
-
-    <a href="{{ '/projects/fpga-concentrese/' | relative_url }}"
-       style="display: block;
-              background: #2563eb;
-              color: #ffffff !important;
-              padding: 12px;
-              margin-top: 15px;
-              border-radius: 7px;
-              text-align: center;
-              font-weight: 600;
-              text-decoration: none;">
-
-      Ver proyecto completo →
-
-    </a>
-
-  </div>
-
-</article>
-
-    <!-- PROYECTO 03 -->
+    <!-- PROYECTO 02: FPGA -->
 
     <article class="jfp-card">
 
-      <div class="jfp-cover">
-        <span>PID</span>
+      <a class="jfp-cover"
+         href="{{ '/projects/fpga-concentrese/' | relative_url }}">
+
+        <img
+          src="{{ '/assets/img/fpga_memorizacion.jpg' | relative_url }}"
+          alt="Juego de memoria en FPGA">
+
+      </a>
+
+      <div class="jfp-body">
+
+        <div class="jfp-number">PROYECTO 02</div>
+
+        <h2>
+          <a href="{{ '/projects/fpga-concentrese/' | relative_url }}">
+            Juego de memoria en FPGA
+          </a>
+        </h2>
+
+        <div class="jfp-category">
+          Diseño digital
+        </div>
+
+        <p class="jfp-description">
+          Desarrollo de un juego interactivo de memoria
+          mediante FPGA, salida VGA, máquinas de estados,
+          temporizadores y generación pseudoaleatoria
+          de parejas mediante LFSR.
+        </p>
+
+        <div class="jfp-tags">
+
+          <span class="jfp-tag">VHDL</span>
+          <span class="jfp-tag">Vivado</span>
+          <span class="jfp-tag">VGA</span>
+          <span class="jfp-tag">FSM</span>
+          <span class="jfp-tag">LFSR</span>
+
+        </div>
+
+        <span class="jfp-status">
+          Implementado
+        </span>
+
+        <a class="jfp-button"
+           href="{{ '/projects/fpga-concentrese/' | relative_url }}">
+          Ver proyecto completo →
+        </a>
+
       </div>
+
+    </article>
+
+    <!-- PROYECTO 03: LEVITACION NEUMATICA -->
+
+    <article class="jfp-card">
+
+      <a class="jfp-cover"
+         href="{{ '/projects/levitacion-neumatica/' | relative_url }}">
+
+        <img
+          src="{{ '/assets/img/levitacion_montaje.jpg' | relative_url }}"
+          alt="Montaje del sistema de levitación neumática">
+
+      </a>
 
       <div class="jfp-body">
 
         <div class="jfp-number">PROYECTO 03</div>
 
-        <h2>Sistema de levitación neumática</h2>
+        <h2>
+          <a href="{{ '/projects/levitacion-neumatica/' | relative_url }}">
+            Sistema de levitación neumática
+          </a>
+        </h2>
 
         <div class="jfp-category">
           Control automático
         </div>
 
         <p class="jfp-description">
-          Identificación y control de un sistema
-          dinámico de levitación de una esfera
-          mediante flujo de aire, medición de
-          posición y controladores PI y PID.
+          Identificación experimental, modelado matemático
+          y control PID con prealimentación para regular
+          la posición de una esfera mediante flujo de aire.
         </p>
 
         <div class="jfp-tags">
+
           <span class="jfp-tag">Arduino</span>
           <span class="jfp-tag">MATLAB</span>
           <span class="jfp-tag">PID</span>
           <span class="jfp-tag">VL53L0X</span>
+          <span class="jfp-tag">Feedforward</span>
+
         </div>
 
         <span class="jfp-status">
           Proyecto experimental
         </span>
 
-      </div>
-
-    </article>
-
-    <!-- PROYECTO 04 -->
-
-    <article class="jfp-card">
-
-      <div class="jfp-cover">
-        <span>FTTH</span>
-      </div>
-
-      <div class="jfp-body">
-
-        <div class="jfp-number">PROYECTO 04</div>
-
-        <h2>Infraestructura de fibra óptica</h2>
-
-        <div class="jfp-category">
-          Telecomunicaciones
-        </div>
-
-        <p class="jfp-description">
-          Diagnóstico, recuperación y documentación
-          de infraestructura de fibra óptica
-          en un entorno institucional, aplicando
-          conocimientos de redes y experiencia
-          técnica de campo.
-        </p>
-
-        <div class="jfp-tags">
-          <span class="jfp-tag">Fibra óptica</span>
-          <span class="jfp-tag">Redes</span>
-          <span class="jfp-tag">Infraestructura</span>
-        </div>
-
-        <span class="jfp-status">
-          En documentación
-        </span>
-
-      </div>
-
-    </article>
-
-    <!-- PROYECTO 05 -->
-
-    <article class="jfp-card">
-
-      <div class="jfp-cover">
-        <span>B &amp; B</span>
-      </div>
-
-      <div class="jfp-body">
-
-        <div class="jfp-number">PROYECTO 05</div>
-
-        <h2>Sistema barra-bola</h2>
-
-        <div class="jfp-category">
-          Control automático
-        </div>
-
-        <p class="jfp-description">
-          Desarrollo de un sistema experimental
-          para estudiar el control de posición
-          de una esfera sobre una barra,
-          utilizando sensores y un servomotor.
-        </p>
-
-        <div class="jfp-tags">
-          <span class="jfp-tag">Control</span>
-          <span class="jfp-tag">Sensores</span>
-          <span class="jfp-tag">Servomotor</span>
-          <span class="jfp-tag">VL53L0X</span>
-        </div>
-
-        <span class="jfp-status">
-          Proyecto experimental
-        </span>
-
-      </div>
-
-    </article>
-
-    <!-- PROYECTO 06 -->
-
-    <article class="jfp-card">
-
-      <div class="jfp-cover">
-        <span>CC/CV</span>
-      </div>
-
-      <div class="jfp-body">
-
-        <div class="jfp-number">PROYECTO 06</div>
-
-        <h2>Cargador de baterías de 12, 24 y 36 V</h2>
-
-        <div class="jfp-category">
-          Electrónica de potencia
-        </div>
-
-        <p class="jfp-description">
-          Desarrollo de un sistema de carga de
-          baterías de plomo mediante convertidor
-          Boost, regulación de corriente y tensión,
-          perfiles de carga y protecciones eléctricas.
-        </p>
-
-        <div class="jfp-tags">
-          <span class="jfp-tag">ESP32</span>
-          <span class="jfp-tag">Boost</span>
-          <span class="jfp-tag">CC/CV</span>
-          <span class="jfp-tag">ACS712</span>
-        </div>
-
-        <span class="jfp-status jfp-development">
-          En desarrollo
-        </span>
-
-      </div>
-
-    </article>
-
-    <!-- PROYECTO 07 -->
-
-    <article class="jfp-card">
-
-      <div class="jfp-cover">
-        <span>DC/AC</span>
-      </div>
-
-      <div class="jfp-body">
-
-        <div class="jfp-number">PROYECTO 07</div>
-
-        <h2>Inversor On-Grid</h2>
-
-        <div class="jfp-category">
-          Electrónica de potencia
-        </div>
-
-        <p class="jfp-description">
-          Estudio y simulación de sistemas de
-          conversión de corriente continua a
-          corriente alterna, orientados a la
-          conexión con la red eléctrica.
-        </p>
-
-        <div class="jfp-tags">
-          <span class="jfp-tag">PSIM</span>
-          <span class="jfp-tag">Inversores</span>
-          <span class="jfp-tag">Simulación</span>
-          <span class="jfp-tag">DC/AC</span>
-        </div>
-
-        <span class="jfp-status">
-          Estudio y simulación
-        </span>
-
-      </div>
-
-    </article>
-
-    <!-- PROYECTO 08 -->
-
-    <article class="jfp-card">
-
-      <div class="jfp-cover">
-        <span>kVA</span>
-      </div>
-
-      <div class="jfp-body">
-
-        <div class="jfp-number">PROYECTO 08</div>
-
-        <h2>Estudio de eficiencia energética</h2>
-
-        <div class="jfp-category">
-          Máquinas eléctricas
-        </div>
-
-        <p class="jfp-description">
-          Análisis técnico y económico de alternativas
-          para mejorar la eficiencia energética de
-          una instalación industrial, considerando
-          transformadores, motores y compensación
-          del factor de potencia.
-        </p>
-
-        <div class="jfp-tags">
-          <span class="jfp-tag">Transformadores</span>
-          <span class="jfp-tag">Factor de potencia</span>
-          <span class="jfp-tag">Motores</span>
-          <span class="jfp-tag">Energía</span>
-        </div>
-
-        <span class="jfp-status">
-          Estudio académico
-        </span>
+        <a class="jfp-button"
+           href="{{ '/projects/levitacion-neumatica/' | relative_url }}">
+          Ver proyecto completo →
+        </a>
 
       </div>
 
