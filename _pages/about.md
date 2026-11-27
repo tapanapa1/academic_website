@@ -2,7 +2,7 @@
 layout: page
 title: Inicio
 permalink: /
-nav: true
+nav: false
 ---
 <style>
 :root {
