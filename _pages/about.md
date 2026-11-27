@@ -1,34 +1,38 @@
 ---
 layout: about
-title: about
+title: Inicio
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-
+subtitle: Ingeniería Electrónica · Telecomunicaciones · Sistemas Embebidos
 profile:
   align: right
   image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image_circular: false
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
+    <p>Medellín, Colombia</p>
+    <p>Instituto Tecnológico Metropolitano (ITM)</p>
+selected_papers: false
+social: false
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
+  enabled: false
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+Soy estudiante de Ingeniería Electrónica del Instituto Tecnológico Metropolitano (ITM), con más de 15 años de experiencia en telecomunicaciones, infraestructura de fibra óptica y coordinación de actividades técnicas.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+Mi perfil integra la experiencia de campo con el diseño, la simulación y la implementación de soluciones electrónicas. Me interesa especialmente la aplicación de sistemas embebidos, electrónica de potencia y control automático a problemas reales de ingeniería.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+### Áreas de interés
+
+- **Telecomunicaciones:** redes FTTH y GPON, diagnóstico y recuperación de infraestructura de fibra óptica.
+- **Electrónica de potencia:** convertidores DC-DC, inversores y control digital.
+- **Sistemas embebidos y diseño digital:** ESP32, Arduino, FPGA y VHDL.
+- **Control automático:** modelado matemático, identificación de sistemas y control PI/PID.
+
+### Proyectos de ingeniería
+
+He desarrollado proyectos académicos y experimentales como un convertidor Boost de 75 W con control en cascada, un juego de memoria implementado en FPGA y un sistema de levitación neumática con control automático.
+
+Mi objetivo profesional es contribuir al desarrollo de soluciones tecnológicas que integren hardware, software y experiencia técnica de campo.
+
+[Mi perfil de GitHub](https://github.com/tapanapa1)
