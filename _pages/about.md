@@ -480,7 +480,30 @@ html[data-theme="dark"] .jf-portfolio {
           PROYECTO 01
         </div>
 
-        <h3>Convertidor DC-DC Boost de 75 W</h3>
+      <a href="{{ '/projects/boost-75w/' | relative_url }}">
+  <img
+    src="{{ '/assets/img/boost_3d.png' | relative_url }}"
+    alt="Convertidor Boost 75 W"
+    style="width: 100%;
+           height: 180px;
+           object-fit: contain;
+           background: #ffffff;
+           border-radius: 8px;
+           margin-bottom: 15px;">
+</a>
+
+<h3>
+  <a href="{{ '/projects/boost-75w/' | relative_url }}"
+     style="color: inherit; text-decoration: none;">
+    Convertidor DC-DC Boost de 75 W
+  </a>
+</h3>
+
+<a class="jf-button"
+   href="{{ '/projects/boost-75w/' | relative_url }}"
+   style="margin-bottom: 15px;">
+  Ver proyecto completo →
+</a>
 
         <p>
           Diseño e implementación de un convertidor
