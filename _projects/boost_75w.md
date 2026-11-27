@@ -690,7 +690,47 @@ html[data-theme="dark"] .boost-page {
     </div>
 
   </section>
+<!-- VIDEO EXPERIMENTAL -->
 
+<section class="bp-section">
+
+  <h2>Demostración experimental</h2>
+
+  <div class="bp-card">
+
+    <p>
+      Registro audiovisual del proyecto
+      convertidor DC-DC Boost sincrónico de 75 W.
+    </p>
+
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      poster="{{ '/assets/img/boost_3d.png' | relative_url }}"
+      style="display: block;
+             width: 100%;
+             max-width: 480px;
+             max-height: 650px;
+             margin: 20px auto;
+             background: #10243e;
+             border-radius: 12px;">
+
+      <source
+        src="{{ '/assets/video/boost_demo.mp4' | relative_url }}"
+        type="video/mp4">
+
+      Tu navegador no admite la reproducción de video.
+
+    </video>
+
+    <p style="text-align: center; font-size: 13px;">
+      Registro experimental del proyecto — ITM, 2026.
+    </p>
+
+  </div>
+
+</section>
   <!-- DOCUMENTOS -->
 
   <section class="bp-section">
