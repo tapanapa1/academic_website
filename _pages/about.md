@@ -295,20 +295,20 @@ html[data-theme="dark"] .jf-portfolio {
 
       <h1>Jhonnathan Franco Martínez</h1>
 
-      <div class="jf-subtitle">
-        Ingeniería Electrónica | Telecomunicaciones
-      </div>
+     <div class="jf-subtitle">
+  Ingeniería Electrónica
+</div>
 
-      <p>
-        Sistemas embebidos, electrónica de potencia,
-        control automático e infraestructura de telecomunicaciones.
-      </p>
+<p>
+  Más de 15 años de experiencia en telecomunicaciones
+  e infraestructura de fibra óptica.
+</p>
 
-      <p>
-        Experiencia técnica y desarrollo de soluciones
-        aplicadas a problemas reales de ingeniería.
-      </p>
-
+<p>
+  Sistemas embebidos, electrónica de potencia,
+  control automático y desarrollo de soluciones
+  tecnológicas.
+</p>
       <div class="jf-buttons">
         <a class="jf-button"
            href="{{ '/projects/' | relative_url }}">
