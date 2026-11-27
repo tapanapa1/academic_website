@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://username.github.io/repositoryname/sitemap.xml
+Sitemap: https://tapanapa1.github.io/academic_website/sitemap.xml
