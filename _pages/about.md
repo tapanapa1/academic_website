@@ -36,3 +36,36 @@ He desarrollado proyectos académicos y experimentales como un convertidor Boost
 Mi objetivo profesional es contribuir al desarrollo de soluciones tecnológicas que integren hardware, software y experiencia técnica de campo.
 
 [Mi perfil de GitHub](https://github.com/tapanapa1)
+
+
+<style>
+  :root {
+    --global-theme-color: #2563eb;
+    --global-hover-color: #17365d;
+  }
+
+  html[data-theme="dark"] {
+    --global-theme-color: #60a5fa;
+    --global-hover-color: #93c5fd;
+  }
+
+  .navbar a.active {
+    color: var(--global-theme-color) !important;
+  }
+
+  .post-title {
+    letter-spacing: -1px;
+  }
+
+  .profile img {
+    border-radius: 12px;
+  }
+
+  .post article {
+    line-height: 1.7;
+  }
+
+  .post article h3 {
+    font-weight: 500;
+  }
+</style>
