@@ -252,7 +252,12 @@ html[data-theme="dark"] .jfp-container {
 
         <div class="jfp-number">PROYECTO 01</div>
 
-        <h2>Convertidor DC-DC Boost de 75 W</h2>
+      <h2>
+  <a href="{{ '/projects/boost-75w/' | relative_url }}"
+     style="color: inherit; text-decoration: none;">
+    Convertidor DC-DC Boost de 75 W
+  </a>
+</h2>
 
         <div class="jfp-category">
           Electrónica de potencia
@@ -274,8 +279,21 @@ html[data-theme="dark"] .jfp-container {
         </div>
 
         <span class="jfp-status">
-          Prototipo implementado
-        </span>
+  Prototipo implementado
+</span>
+
+<a href="{{ '/projects/boost-75w/' | relative_url }}"
+   style="display: block;
+          background: #2563eb;
+          color: #ffffff !important;
+          padding: 12px;
+          margin-top: 15px;
+          border-radius: 7px;
+          text-align: center;
+          font-weight: 600;
+          text-decoration: none;">
+  Ver proyecto completo →
+</a>
 
       </div>
 
