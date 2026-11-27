@@ -1,16 +1,16 @@
+
+
+
 ---
 layout: page
 title: Inicio
 permalink: /
 nav: false
 ---
-
 <style>
-
-.post-header {
+  .post-header {
   display: none !important;
 }
-
 :root {
   --global-theme-color: #2563eb;
   --global-hover-color: #17365d;
@@ -41,8 +41,6 @@ html[data-theme="dark"] .jf-portfolio {
   --jf-soft: #1e293b;
   --jf-border: #334155;
 }
-
-/* PRESENTACION PRINCIPAL */
 
 .jf-hero {
   display: grid;
@@ -99,8 +97,6 @@ html[data-theme="dark"] .jf-portfolio {
   margin-top: 10px;
 }
 
-/* BOTONES */
-
 .jf-buttons {
   display: flex;
   flex-wrap: wrap;
@@ -129,8 +125,6 @@ html[data-theme="dark"] .jf-portfolio {
   border: 1px solid #93c5fd;
 }
 
-/* INDICADORES PROFESIONALES */
-
 .jf-stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -158,8 +152,6 @@ html[data-theme="dark"] .jf-portfolio {
   color: var(--jf-text);
 }
 
-/* SECCIONES */
-
 .jf-section {
   margin: 36px 0;
 }
@@ -172,8 +164,6 @@ html[data-theme="dark"] .jf-portfolio {
   padding-bottom: 10px;
   margin-bottom: 22px;
 }
-
-/* TARJETAS */
 
 .jf-grid {
   display: grid;
@@ -219,8 +209,6 @@ html[data-theme="dark"] .jf-portfolio {
   margin-bottom: 12px;
 }
 
-/* ETIQUETAS TECNOLOGICAS */
-
 .jf-tags {
   display: flex;
   flex-wrap: wrap;
@@ -236,8 +224,6 @@ html[data-theme="dark"] .jf-portfolio {
   border-radius: 5px;
 }
 
-/* PROYECTOS DESTACADOS */
-
 .jf-project {
   border-top: 4px solid #2563eb;
 }
@@ -249,8 +235,6 @@ html[data-theme="dark"] .jf-portfolio {
   font-weight: 700;
   margin-bottom: 10px;
 }
-
-/* CONTACTO */
 
 .jf-contact {
   background: var(--jf-soft);
@@ -274,10 +258,7 @@ html[data-theme="dark"] .jf-portfolio {
   color: var(--global-theme-color) !important;
 }
 
-/* ADAPTACION A CELULARES */
-
 @media (max-width: 650px) {
-
   .jf-hero {
     grid-template-columns: 1fr;
     padding: 25px;
@@ -301,9 +282,7 @@ html[data-theme="dark"] .jf-portfolio {
   .jf-grid {
     grid-template-columns: 1fr;
   }
-
 }
-
 </style>
 
 <div class="jf-portfolio" markdown="0">
@@ -313,30 +292,27 @@ html[data-theme="dark"] .jf-portfolio {
   <section class="jf-hero">
 
     <div>
-
       <div class="jf-eyebrow">
         PORTAFOLIO PROFESIONAL
       </div>
 
       <h1>Jhonnathan Franco Martínez</h1>
 
-      <div class="jf-subtitle">
-        Ingeniería Electrónica
-      </div>
+     <div class="jf-subtitle">
+  Ingeniería Electrónica
+</div>
 
-      <p>
-        Más de 15 años de experiencia en telecomunicaciones
-        e infraestructura de fibra óptica.
-      </p>
+<p>
+  Más de 15 años de experiencia en telecomunicaciones
+  e infraestructura de fibra óptica.
+</p>
 
-      <p>
-        Sistemas embebidos, electrónica de potencia,
-        control automático y desarrollo de soluciones
-        tecnológicas.
-      </p>
-
+<p>
+  Sistemas embebidos, electrónica de potencia,
+  control automático y desarrollo de soluciones
+  tecnológicas.
+</p>
       <div class="jf-buttons">
-
         <a class="jf-button"
            href="{{ '/projects/' | relative_url }}">
           Explorar proyectos
@@ -346,13 +322,10 @@ html[data-theme="dark"] .jf-portfolio {
            href="{{ '/cv/' | relative_url }}">
           Currículum
         </a>
-
       </div>
-
     </div>
 
     <div class="jf-photo">
-
       <img
         src="{{ '/assets/img/prof_pic.jpg' | relative_url }}"
         alt="Fotografía de Jhonnathan Franco Martínez">
@@ -360,7 +333,6 @@ html[data-theme="dark"] .jf-portfolio {
       <div class="jf-location">
         Medellín, Antioquia, Colombia
       </div>
-
     </div>
 
   </section>
@@ -431,95 +403,67 @@ html[data-theme="dark"] .jf-portfolio {
     <div class="jf-grid">
 
       <div class="jf-card">
-
         <span class="jf-icon">TEL</span>
-
         <h3>Telecomunicaciones</h3>
-
         <p>
           Infraestructura de fibra óptica,
           diagnóstico de redes y coordinación
           de actividades técnicas.
         </p>
-
         <div class="jf-tags">
-
           <span class="jf-tag">FTTH</span>
           <span class="jf-tag">GPON</span>
           <span class="jf-tag">Fibra óptica</span>
-
         </div>
-
       </div>
 
       <div class="jf-card">
-
         <span class="jf-icon">PWR</span>
-
         <h3>Electrónica de potencia</h3>
-
         <p>
           Diseño y análisis de convertidores,
           circuitos electrónicos y sistemas
           de conversión de energía.
         </p>
-
         <div class="jf-tags">
-
           <span class="jf-tag">DC-DC</span>
           <span class="jf-tag">PCB</span>
           <span class="jf-tag">PSIM</span>
           <span class="jf-tag">Inversores</span>
-
         </div>
-
       </div>
 
       <div class="jf-card">
-
         <span class="jf-icon">EMB</span>
-
         <h3>Sistemas embebidos</h3>
-
         <p>
           Programación de microcontroladores,
           adquisición de señales, sensores
           y diseño de sistemas digitales.
         </p>
-
         <div class="jf-tags">
-
           <span class="jf-tag">ESP32</span>
           <span class="jf-tag">Arduino</span>
           <span class="jf-tag">C/C++</span>
           <span class="jf-tag">FPGA</span>
           <span class="jf-tag">VHDL</span>
-
         </div>
-
       </div>
 
       <div class="jf-card">
-
         <span class="jf-icon">CTRL</span>
-
         <h3>Control automático</h3>
-
         <p>
           Modelado matemático, identificación
           de sistemas dinámicos y diseño
           de controladores.
         </p>
-
         <div class="jf-tags">
-
           <span class="jf-tag">MATLAB</span>
           <span class="jf-tag">Simulink</span>
           <span class="jf-tag">PI</span>
           <span class="jf-tag">PID</span>
-
         </div>
-
       </div>
 
     </div>
@@ -534,42 +478,35 @@ html[data-theme="dark"] .jf-portfolio {
 
     <div class="jf-grid">
 
-      <!-- PROYECTO 01: BOOST -->
-
       <div class="jf-card jf-project">
-
         <div class="jf-project-number">
           PROYECTO 01
         </div>
 
-        <a href="{{ '/projects/boost-75w/' | relative_url }}">
+      <a href="{{ '/projects/boost-75w/' | relative_url }}">
+  <img
+    src="{{ '/assets/img/boost_3d.png' | relative_url }}"
+    alt="Convertidor Boost 75 W"
+    style="width: 100%;
+           height: 180px;
+           object-fit: contain;
+           background: #ffffff;
+           border-radius: 8px;
+           margin-bottom: 15px;">
+</a>
 
-          <img
-            src="{{ '/assets/img/boost_3d.png' | relative_url }}"
-            alt="Convertidor Boost 75 W"
-            style="width:100%;
-                   height:180px;
-                   object-fit:contain;
-                   background:#ffffff;
-                   border-radius:8px;
-                   margin-bottom:15px;">
+<h3>
+  <a href="{{ '/projects/boost-75w/' | relative_url }}"
+     style="color: inherit; text-decoration: none;">
+    Convertidor DC-DC Boost de 75 W
+  </a>
+</h3>
 
-        </a>
-
-        <h3>
-
-          <a href="{{ '/projects/boost-75w/' | relative_url }}"
-             style="color:inherit; text-decoration:none;">
-            Convertidor DC-DC Boost de 75 W
-          </a>
-
-        </h3>
-
-        <a class="jf-button"
-           href="{{ '/projects/boost-75w/' | relative_url }}"
-           style="margin-bottom:15px;">
-          Ver proyecto completo →
-        </a>
+<a class="jf-button"
+   href="{{ '/projects/boost-75w/' | relative_url }}"
+   style="margin-bottom: 15px;">
+  Ver proyecto completo →
+</a>
 
         <p>
           Diseño e implementación de un convertidor
@@ -578,52 +515,46 @@ html[data-theme="dark"] .jf-portfolio {
         </p>
 
         <div class="jf-tags">
-
           <span class="jf-tag">ESP32</span>
           <span class="jf-tag">Control PI</span>
           <span class="jf-tag">75 W</span>
           <span class="jf-tag">MATLAB</span>
-
         </div>
-
       </div>
 
-      <!-- PROYECTO 02: FPGA -->
-
       <div class="jf-card jf-project">
-
         <div class="jf-project-number">
           PROYECTO 02
         </div>
 
-        <a href="{{ '/projects/fpga-concentrese/' | relative_url }}">
+       <a href="{{ '/projects/fpga-concentrese/' | relative_url }}">
 
-          <img
-            src="{{ '/assets/img/fpga_memorizacion.jpg' | relative_url }}"
-            alt="Juego de memoria en FPGA"
-            style="width:100%;
-                   height:180px;
-                   object-fit:contain;
-                   background:#10243e;
-                   border-radius:8px;
-                   margin-bottom:15px;">
+  <img
+    src="{{ '/assets/img/fpga_memorizacion.jpg' | relative_url }}"
+    alt="Juego de memoria en FPGA"
+    style="width: 100%;
+           height: 180px;
+           object-fit: contain;
+           background: #10243e;
+           border-radius: 8px;
+           margin-bottom: 15px;">
 
-        </a>
+</a>
 
-        <h3>
+<h3>
+  <a href="{{ '/projects/fpga-concentrese/' | relative_url }}"
+     style="color: inherit; text-decoration: none;">
+    Juego de memoria en FPGA
+  </a>
+</h3>
 
-          <a href="{{ '/projects/fpga-concentrese/' | relative_url }}"
-             style="color:inherit; text-decoration:none;">
-            Juego de memoria en FPGA
-          </a>
+<a class="jf-button"
+   href="{{ '/projects/fpga-concentrese/' | relative_url }}"
+   style="margin-bottom: 15px;">
 
-        </h3>
+  Ver proyecto completo →
 
-        <a class="jf-button"
-           href="{{ '/projects/fpga-concentrese/' | relative_url }}"
-           style="margin-bottom:15px;">
-          Ver proyecto completo →
-        </a>
+</a>
 
         <p>
           Implementación de un sistema digital interactivo
@@ -632,79 +563,61 @@ html[data-theme="dark"] .jf-portfolio {
         </p>
 
         <div class="jf-tags">
-
           <span class="jf-tag">VHDL</span>
           <span class="jf-tag">Vivado</span>
           <span class="jf-tag">FSM</span>
           <span class="jf-tag">LFSR</span>
-
         </div>
-
       </div>
 
-      <!-- PROYECTO 03: LEVITACION NEUMATICA -->
-
       <div class="jf-card jf-project">
-
         <div class="jf-project-number">
           PROYECTO 03
         </div>
 
-        <a href="{{ '/projects/levitacion-neumatica/' | relative_url }}">
-
-          <img
-            src="{{ '/assets/img/levitacion_montaje.jpg' | relative_url }}"
-            alt="Sistema de levitación neumática"
-            style="width:100%;
-                   height:180px;
-                   object-fit:contain;
-                   background:#10243e;
-                   border-radius:8px;
-                   margin-bottom:15px;">
-
-        </a>
-
-        <h3>
-
-          <a href="{{ '/projects/levitacion-neumatica/' | relative_url }}"
-             style="color:inherit; text-decoration:none;">
-            Sistema de levitación neumática
-          </a>
-
-        </h3>
-
-        <a class="jf-button"
-           href="{{ '/projects/levitacion-neumatica/' | relative_url }}"
-           style="margin-bottom:15px;">
-          Ver proyecto completo →
-        </a>
+        <h3>Levitación neumática</h3>
 
         <p>
-          Identificación experimental, modelado matemático
-          y control PID con prealimentación para regular
-          la posición de una esfera mediante flujo de aire.
+          Identificación y control de un sistema
+          de levitación de una esfera mediante
+          flujo de aire y medición de posición.
         </p>
 
         <div class="jf-tags">
-
           <span class="jf-tag">Arduino</span>
           <span class="jf-tag">PID</span>
           <span class="jf-tag">MATLAB</span>
           <span class="jf-tag">VL53L0X</span>
+        </div>
+      </div>
 
+      <div class="jf-card jf-project">
+        <div class="jf-project-number">
+          PROYECTO 04
         </div>
 
+        <h3>Infraestructura de fibra óptica</h3>
+
+        <p>
+          Recuperación, diagnóstico y documentación
+          de infraestructura de fibra óptica
+          en un entorno institucional.
+        </p>
+
+        <div class="jf-tags">
+          <span class="jf-tag">Fibra óptica</span>
+          <span class="jf-tag">Redes</span>
+          <span class="jf-tag">Infraestructura</span>
+        </div>
       </div>
 
     </div>
 
     <div class="jf-buttons">
-
       <a class="jf-button"
          href="{{ '/projects/' | relative_url }}">
         Ver todos los proyectos
       </a>
-
     </div>
 
   </section>
@@ -716,7 +629,6 @@ html[data-theme="dark"] .jf-portfolio {
     <h2>Formación académica</h2>
 
     <div class="jf-card">
-
       <span class="jf-icon">ITM</span>
 
       <h3>Ingeniería Electrónica</h3>
@@ -728,7 +640,6 @@ html[data-theme="dark"] .jf-portfolio {
       <p>
         Medellín, Colombia | En curso
       </p>
-
     </div>
 
   </section>
@@ -764,3 +675,7 @@ html[data-theme="dark"] .jf-portfolio {
   </section>
 
 </div>
+
+
+
+
