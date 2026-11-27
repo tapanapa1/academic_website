@@ -129,7 +129,7 @@ html[data-theme="dark"] .jf-portfolio {
   border: 1px solid #93c5fd;
 }
 
-/* INDICADORES */
+/* INDICADORES PROFESIONALES */
 
 .jf-stats {
   display: grid;
@@ -173,7 +173,7 @@ html[data-theme="dark"] .jf-portfolio {
   margin-bottom: 22px;
 }
 
-/* COMPETENCIAS */
+/* TARJETAS */
 
 .jf-grid {
   display: grid;
@@ -219,6 +219,8 @@ html[data-theme="dark"] .jf-portfolio {
   margin-bottom: 12px;
 }
 
+/* ETIQUETAS TECNOLOGICAS */
+
 .jf-tags {
   display: flex;
   flex-wrap: wrap;
@@ -236,75 +238,16 @@ html[data-theme="dark"] .jf-portfolio {
 
 /* PROYECTOS DESTACADOS */
 
-.jf-project-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-}
-
 .jf-project {
   border-top: 4px solid #2563eb;
-  display: flex;
-  flex-direction: column;
-  position: relative;
-  padding: 16px;
 }
 
 .jf-project-number {
-  color: var(--global-theme-color);
+  color: #2563eb;
   font-size: 11px;
   letter-spacing: 1px;
   font-weight: 700;
   margin-bottom: 10px;
-}
-
-.jf-project-image {
-  display: block;
-  width: 100%;
-  height: 180px;
-  background: #10243e;
-  border-radius: 8px;
-  overflow: hidden;
-  margin-bottom: 15px;
-}
-
-.jf-project-image img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
-
-.jf-project h3 {
-  font-size: 18px;
-  line-height: 1.4;
-}
-
-.jf-project h3 a {
-  color: inherit;
-  text-decoration: none;
-}
-
-.jf-project .jf-tags {
-  margin-top: auto;
-  padding-top: 12px;
-}
-
-.jf-project-button {
-  display: block;
-  text-align: center;
-  margin-top: 18px;
-}
-
-.jf-project-button::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: 1;
-}
-
-.jf-project a:focus-visible {
-  outline: 3px solid #60a5fa;
-  outline-offset: -3px;
 }
 
 /* CONTACTO */
@@ -333,14 +276,6 @@ html[data-theme="dark"] .jf-portfolio {
 
 /* ADAPTACION A CELULARES */
 
-@media (max-width: 850px) {
-
-  .jf-project-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-}
-
 @media (max-width: 650px) {
 
   .jf-hero {
@@ -359,14 +294,12 @@ html[data-theme="dark"] .jf-portfolio {
     justify-content: center;
   }
 
-  .jf-stats,
-  .jf-grid,
-  .jf-project-grid {
+  .jf-stats {
     grid-template-columns: 1fr;
   }
 
-  .jf-project-image {
-    height: 240px;
+  .jf-grid {
+    grid-template-columns: 1fr;
   }
 
 }
@@ -489,7 +422,7 @@ html[data-theme="dark"] .jf-portfolio {
 
   </section>
 
-  <!-- COMPETENCIAS TECNICAS -->
+  <!-- COMPETENCIAS -->
 
   <section class="jf-section">
 
@@ -510,9 +443,11 @@ html[data-theme="dark"] .jf-portfolio {
         </p>
 
         <div class="jf-tags">
+
           <span class="jf-tag">FTTH</span>
           <span class="jf-tag">GPON</span>
           <span class="jf-tag">Fibra óptica</span>
+
         </div>
 
       </div>
@@ -530,10 +465,12 @@ html[data-theme="dark"] .jf-portfolio {
         </p>
 
         <div class="jf-tags">
+
           <span class="jf-tag">DC-DC</span>
           <span class="jf-tag">PCB</span>
           <span class="jf-tag">PSIM</span>
           <span class="jf-tag">Inversores</span>
+
         </div>
 
       </div>
@@ -551,11 +488,13 @@ html[data-theme="dark"] .jf-portfolio {
         </p>
 
         <div class="jf-tags">
+
           <span class="jf-tag">ESP32</span>
           <span class="jf-tag">Arduino</span>
           <span class="jf-tag">C/C++</span>
           <span class="jf-tag">FPGA</span>
           <span class="jf-tag">VHDL</span>
+
         </div>
 
       </div>
@@ -573,10 +512,12 @@ html[data-theme="dark"] .jf-portfolio {
         </p>
 
         <div class="jf-tags">
+
           <span class="jf-tag">MATLAB</span>
           <span class="jf-tag">Simulink</span>
           <span class="jf-tag">PI</span>
           <span class="jf-tag">PID</span>
+
         </div>
 
       </div>
@@ -591,38 +532,48 @@ html[data-theme="dark"] .jf-portfolio {
 
     <h2>Proyectos destacados</h2>
 
-    <div class="jf-project-grid">
+    <div class="jf-grid">
 
-      <!-- PROYECTO 01 -->
+      <!-- PROYECTO 01: BOOST -->
 
-      <article class="jf-card jf-project">
+      <div class="jf-card jf-project">
 
         <div class="jf-project-number">
           PROYECTO 01
         </div>
 
-        <a class="jf-project-image"
-           href="{{ '/projects/boost-75w/' | relative_url }}"
-           style="background:#ffffff;">
+        <a href="{{ '/projects/boost-75w/' | relative_url }}">
 
           <img
             src="{{ '/assets/img/boost_3d.png' | relative_url }}"
-            alt="Convertidor Boost de 75 W"
-            loading="lazy">
+            alt="Convertidor Boost 75 W"
+            style="width:100%;
+                   height:180px;
+                   object-fit:contain;
+                   background:#ffffff;
+                   border-radius:8px;
+                   margin-bottom:15px;">
 
         </a>
 
         <h3>
 
-          <a href="{{ '/projects/boost-75w/' | relative_url }}">
+          <a href="{{ '/projects/boost-75w/' | relative_url }}"
+             style="color:inherit; text-decoration:none;">
             Convertidor DC-DC Boost de 75 W
           </a>
 
         </h3>
 
+        <a class="jf-button"
+           href="{{ '/projects/boost-75w/' | relative_url }}"
+           style="margin-bottom:15px;">
+          Ver proyecto completo →
+        </a>
+
         <p>
           Diseño e implementación de un convertidor
-          elevador de 12 V a 36 V con control
+          elevador de 12 V a 36 V, con control
           PI en cascada y regulación digital mediante ESP32.
         </p>
 
@@ -635,38 +586,44 @@ html[data-theme="dark"] .jf-portfolio {
 
         </div>
 
-        <a class="jf-button jf-project-button"
-           href="{{ '/projects/boost-75w/' | relative_url }}">
-          Ver proyecto completo →
-        </a>
+      </div>
 
-      </article>
+      <!-- PROYECTO 02: FPGA -->
 
-      <!-- PROYECTO 02 -->
-
-      <article class="jf-card jf-project">
+      <div class="jf-card jf-project">
 
         <div class="jf-project-number">
           PROYECTO 02
         </div>
 
-        <a class="jf-project-image"
-           href="{{ '/projects/fpga-concentrese/' | relative_url }}">
+        <a href="{{ '/projects/fpga-concentrese/' | relative_url }}">
 
           <img
             src="{{ '/assets/img/fpga_memorizacion.jpg' | relative_url }}"
             alt="Juego de memoria en FPGA"
-            loading="lazy">
+            style="width:100%;
+                   height:180px;
+                   object-fit:contain;
+                   background:#10243e;
+                   border-radius:8px;
+                   margin-bottom:15px;">
 
         </a>
 
         <h3>
 
-          <a href="{{ '/projects/fpga-concentrese/' | relative_url }}">
+          <a href="{{ '/projects/fpga-concentrese/' | relative_url }}"
+             style="color:inherit; text-decoration:none;">
             Juego de memoria en FPGA
           </a>
 
         </h3>
+
+        <a class="jf-button"
+           href="{{ '/projects/fpga-concentrese/' | relative_url }}"
+           style="margin-bottom:15px;">
+          Ver proyecto completo →
+        </a>
 
         <p>
           Implementación de un sistema digital interactivo
@@ -683,38 +640,44 @@ html[data-theme="dark"] .jf-portfolio {
 
         </div>
 
-        <a class="jf-button jf-project-button"
-           href="{{ '/projects/fpga-concentrese/' | relative_url }}">
-          Ver proyecto completo →
-        </a>
+      </div>
 
-      </article>
+      <!-- PROYECTO 03: LEVITACION NEUMATICA -->
 
-      <!-- PROYECTO 03 -->
-
-      <article class="jf-card jf-project">
+      <div class="jf-card jf-project">
 
         <div class="jf-project-number">
           PROYECTO 03
         </div>
 
-        <a class="jf-project-image"
-           href="{{ '/projects/levitacion-neumatica/' | relative_url }}">
+        <a href="{{ '/projects/levitacion-neumatica/' | relative_url }}">
 
           <img
             src="{{ '/assets/img/levitacion_montaje.jpg' | relative_url }}"
             alt="Sistema de levitación neumática"
-            loading="lazy">
+            style="width:100%;
+                   height:180px;
+                   object-fit:contain;
+                   background:#10243e;
+                   border-radius:8px;
+                   margin-bottom:15px;">
 
         </a>
 
         <h3>
 
-          <a href="{{ '/projects/levitacion-neumatica/' | relative_url }}">
+          <a href="{{ '/projects/levitacion-neumatica/' | relative_url }}"
+             style="color:inherit; text-decoration:none;">
             Sistema de levitación neumática
           </a>
 
         </h3>
+
+        <a class="jf-button"
+           href="{{ '/projects/levitacion-neumatica/' | relative_url }}"
+           style="margin-bottom:15px;">
+          Ver proyecto completo →
+        </a>
 
         <p>
           Identificación experimental, modelado matemático
@@ -731,12 +694,7 @@ html[data-theme="dark"] .jf-portfolio {
 
         </div>
 
-        <a class="jf-button jf-project-button"
-           href="{{ '/projects/levitacion-neumatica/' | relative_url }}">
-          Ver proyecto completo →
-        </a>
-
-      </article>
+      </div>
 
     </div>
 
@@ -744,14 +702,14 @@ html[data-theme="dark"] .jf-portfolio {
 
       <a class="jf-button"
          href="{{ '/projects/' | relative_url }}">
-        Ver todos los proyectos →
+        Ver todos los proyectos
       </a>
 
     </div>
 
   </section>
 
-  <!-- FORMACION ACADEMICA -->
+  <!-- FORMACION -->
 
   <section class="jf-section">
 
@@ -775,7 +733,7 @@ html[data-theme="dark"] .jf-portfolio {
 
   </section>
 
-  <!-- CONTACTO PROFESIONAL -->
+  <!-- CONTACTO -->
 
   <section class="jf-section">
 
@@ -795,22 +753,11 @@ html[data-theme="dark"] .jf-portfolio {
         Medellín, Antioquia, Colombia
       </p>
 
-      <div class="jf-buttons"
-           style="justify-content:center;">
-
-        <a class="jf-button"
-           href="https://github.com/tapanapa1"
-           target="_blank"
-           rel="noopener noreferrer">
-          Mi perfil de GitHub
-        </a>
-
-        <a class="jf-button"
-           href="{{ '/cv/' | relative_url }}">
-          Consultar currículum
-        </a>
-
-      </div>
+      <a href="https://github.com/tapanapa1"
+         target="_blank"
+         rel="noopener noreferrer">
+        Mi perfil de GitHub
+      </a>
 
     </div>
 
