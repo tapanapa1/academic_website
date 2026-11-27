@@ -895,7 +895,43 @@ html[data-theme="dark"] .fpga-page {
     </div>
 
   </section>
+<!-- ARCHIVOS DEL PROYECTO -->
 
+<section class="fp-section">
+
+  <h2>Archivos del proyecto Vivado</h2>
+
+  <div class="fp-card">
+
+    <h3>Proyecto Concéntrese VGA</h3>
+
+    <p>
+      Archivo del proyecto desarrollado en AMD Vivado
+      para la implementación del juego de memoria
+      sobre la plataforma FPGA Nexys A7.
+    </p>
+
+    <ul>
+      <li>Archivo de proyecto XPR.</li>
+      <li>Archivo de programación Bitstream.</li>
+      <li>Reportes de síntesis.</li>
+      <li>Reportes de implementación.</li>
+      <li>Resultados del análisis temporal.</li>
+    </ul>
+
+    <p>
+      Formato ZIP · Tamaño aproximado: 3.13 MB.
+    </p>
+
+    <a class="fp-button"
+       href="{{ '/assets/pdf/fpga_proyecto_vivado.zip' | relative_url }}"
+       download>
+      Descargar proyecto Vivado ↓
+    </a>
+
+  </div>
+
+</section>
   <!-- TECNOLOGIAS -->
 
   <section class="fp-section">
