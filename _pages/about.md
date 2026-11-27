@@ -5,6 +5,9 @@ permalink: /
 nav: false
 ---
 <style>
+  .post-header {
+  display: none !important;
+}
 :root {
   --global-theme-color: #2563eb;
   --global-hover-color: #17365d;
