@@ -301,44 +301,71 @@ html[data-theme="dark"] .jfp-container {
 
     <!-- PROYECTO 02 -->
 
-    <article class="jfp-card">
+<article class="jfp-card">
 
-      <div class="jfp-cover">
-        <span>FPGA</span>
-      </div>
+  <a class="jfp-cover"
+     href="{{ '/projects/fpga-concentrese/' | relative_url }}"
+     style="background: #10243e;">
 
-      <div class="jfp-body">
+    <img
+      src="{{ '/assets/img/fpga_memorizacion.jpg' | relative_url }}"
+      alt="Juego de memoria en FPGA"
+      style="object-fit: contain;">
 
-        <div class="jfp-number">PROYECTO 02</div>
+  </a>
 
-        <h2>Juego de memoria en FPGA</h2>
+  <div class="jfp-body">
 
-        <div class="jfp-category">
-          Diseño digital
-        </div>
+    <div class="jfp-number">PROYECTO 02</div>
 
-        <p class="jfp-description">
-          Desarrollo de un juego interactivo de memoria
-          mediante FPGA, salida VGA, máquinas de estados,
-          temporizadores y generación pseudoaleatoria
-          de parejas mediante LFSR.
-        </p>
+    <h2>
+      <a href="{{ '/projects/fpga-concentrese/' | relative_url }}"
+         style="color: inherit; text-decoration: none;">
+        Juego de memoria en FPGA
+      </a>
+    </h2>
 
-        <div class="jfp-tags">
-          <span class="jfp-tag">VHDL</span>
-          <span class="jfp-tag">Vivado</span>
-          <span class="jfp-tag">VGA</span>
-          <span class="jfp-tag">FSM</span>
-          <span class="jfp-tag">LFSR</span>
-        </div>
+    <div class="jfp-category">
+      Diseño digital
+    </div>
 
-        <span class="jfp-status">
-          Implementado
-        </span>
+    <p class="jfp-description">
+      Desarrollo de un juego interactivo de memoria
+      mediante FPGA, salida VGA, máquinas de estados,
+      temporizadores y generación pseudoaleatoria
+      de parejas mediante LFSR.
+    </p>
 
-      </div>
+    <div class="jfp-tags">
+      <span class="jfp-tag">VHDL</span>
+      <span class="jfp-tag">Vivado</span>
+      <span class="jfp-tag">VGA</span>
+      <span class="jfp-tag">FSM</span>
+      <span class="jfp-tag">LFSR</span>
+    </div>
 
-    </article>
+    <span class="jfp-status">
+      Implementado
+    </span>
+
+    <a href="{{ '/projects/fpga-concentrese/' | relative_url }}"
+       style="display: block;
+              background: #2563eb;
+              color: #ffffff !important;
+              padding: 12px;
+              margin-top: 15px;
+              border-radius: 7px;
+              text-align: center;
+              font-weight: 600;
+              text-decoration: none;">
+
+      Ver proyecto completo →
+
+    </a>
+
+  </div>
+
+</article>
 
     <!-- PROYECTO 03 -->
 
