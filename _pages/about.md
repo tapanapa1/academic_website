@@ -524,7 +524,34 @@ html[data-theme="dark"] .jf-portfolio {
           PROYECTO 02
         </div>
 
-        <h3>Juego de memoria en FPGA</h3>
+       <a href="{{ '/projects/fpga-concentrese/' | relative_url }}">
+
+  <img
+    src="{{ '/assets/img/fpga_memorizacion.jpg' | relative_url }}"
+    alt="Juego de memoria en FPGA"
+    style="width: 100%;
+           height: 180px;
+           object-fit: contain;
+           background: #10243e;
+           border-radius: 8px;
+           margin-bottom: 15px;">
+
+</a>
+
+<h3>
+  <a href="{{ '/projects/fpga-concentrese/' | relative_url }}"
+     style="color: inherit; text-decoration: none;">
+    Juego de memoria en FPGA
+  </a>
+</h3>
+
+<a class="jf-button"
+   href="{{ '/projects/fpga-concentrese/' | relative_url }}"
+   style="margin-bottom: 15px;">
+
+  Ver proyecto completo →
+
+</a>
 
         <p>
           Implementación de un sistema digital interactivo
