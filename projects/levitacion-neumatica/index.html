@@ -1,0 +1,476 @@
+<!DOCTYPE html> <html lang="es"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Sistema de levitación neumática | Jhonnathan Franco Martínez </title> <meta name="author" content="Jhonnathan Franco Martínez"> <meta name="description" content=""> <meta name="keywords" content="ingeniería electrónica, telecomunicaciones, fibra óptica, FTTH, GPON, ESP32, FPGA, VHDL, MATLAB, control automático"> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 930px;
+  }
+</style> <link rel="stylesheet" href="/academic_website/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/academic_website/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="data:image/svg+xml,&lt;svg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%20100%20100%22&gt;&lt;text%20y=%22.9em%22%20font-size=%2290%22&gt;%E2%9A%A1&lt;/text&gt;&lt;/svg&gt;"> <link rel="stylesheet" href="/academic_website/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://tapanapa1.github.io/academic_website/projects/levitacion-neumatica/"> <script src="/academic_website/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/academic_website/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/academic_website/"> <span class="font-weight-bold">Jhonnathan</span> Franco Martínez </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/academic_website/">Inicio </a> </li> <li class="nav-item active"> <a class="nav-link" href="/academic_website/projects/">Proyectos <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/academic_website/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Sistema de levitación neumática</h1> <p class="post-description"></p> </header> <article> <style>
+
+.post-header {
+  display: none !important;
+}
+
+:root {
+  --global-theme-color: #2563eb;
+  --global-hover-color: #17365d;
+}
+
+.lv-page {
+  --lv-title: #17365d;
+  --lv-text: #334155;
+  --lv-card: #ffffff;
+  --lv-border: #dbe3ed;
+  --lv-soft: #f1f5f9;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.7;
+  color: var(--lv-text);
+}
+
+html[data-theme="dark"] .lv-page {
+  --lv-title: #bfdbfe;
+  --lv-text: #cbd5e1;
+  --lv-card: #1e293b;
+  --lv-border: #334155;
+  --lv-soft: #0f172a;
+}
+
+.lv-back {
+  display: inline-block;
+  margin-bottom: 22px;
+  font-weight: 600;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.lv-hero {
+  background: linear-gradient(135deg, #10243e, #17365d);
+  border-radius: 16px;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 24px;
+}
+
+.lv-hero h1 {
+  color: #ffffff !important;
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.lv-hero p {
+  color: #dbeafe;
+  font-size: 14px;
+}
+
+.lv-hero img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+  background: #10243e;
+  border-radius: 12px;
+}
+
+.lv-label {
+  color: #93c5fd;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.lv-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.lv-metric {
+  padding: 20px 10px;
+  text-align: center;
+  background: var(--lv-soft);
+  border: 1px solid var(--lv-border);
+  border-radius: 12px;
+  font-size: 12px;
+}
+
+.lv-metric strong {
+  display: block;
+  color: var(--lv-title);
+  font-size: 25px;
+  margin-bottom: 6px;
+}
+
+.lv-section {
+  margin: 34px 0;
+}
+
+.lv-section h2 {
+  color: var(--lv-title);
+  font-size: 25px;
+  font-weight: 700;
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #2563eb;
+}
+
+.lv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.lv-card {
+  background: var(--lv-card);
+  border: 1px solid var(--lv-border);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.lv-card h3 {
+  color: var(--lv-title);
+  font-size: 18px;
+  font-weight: 700;
+  margin-top: 0;
+}
+
+.lv-card p,
+.lv-card li {
+  font-size: 14px;
+}
+
+.lv-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.lv-gallery figure {
+  margin: 0;
+  background: var(--lv-card);
+  border: 1px solid var(--lv-border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.lv-gallery img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  background: #ffffff;
+  display: block;
+}
+
+.lv-gallery figcaption {
+  padding: 14px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.lv-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.lv-table th {
+  background: #17365d;
+  color: #ffffff;
+  padding: 12px;
+  text-align: left;
+}
+
+.lv-table td {
+  padding: 12px;
+  border-bottom: 1px solid var(--lv-border);
+}
+
+.lv-table tr:nth-child(even) {
+  background: var(--lv-soft);
+}
+
+.lv-note {
+  background: var(--lv-soft);
+  padding: 20px;
+  border-left: 4px solid #2563eb;
+  border-radius: 8px;
+  margin-top: 18px;
+}
+
+.lv-equation {
+  background: var(--lv-soft);
+  border: 1px solid var(--lv-border);
+  border-radius: 10px;
+  padding: 22px;
+  text-align: center;
+  font-size: 18px;
+  font-family: Georgia, serif;
+  overflow-x: auto;
+  margin: 18px 0;
+}
+
+.lv-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 25px 0;
+}
+
+.lv-block {
+  background: #17365d;
+  color: #ffffff;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.lv-arrow {
+  font-size: 22px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.lv-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.lv-tags span {
+  background: var(--lv-soft);
+  color: var(--lv-text);
+  border: 1px solid var(--lv-border);
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.lv-button {
+  display: inline-block;
+  background: #2563eb;
+  color: #ffffff !important;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none !important;
+}
+
+.lv-button:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 700px) {
+
+  .lv-hero,
+  .lv-gallery,
+  .lv-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lv-metrics {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lv-hero {
+    padding: 22px;
+  }
+
+}
+
+</style> <div class="lv-page"> <a class="lv-back" href="/academic_website/projects/"> ← Volver a proyectos </a> <section class="lv-hero"> <div> <div class="lv-label"> PROYECTO 03 · CONTROL AUTOMÁTICO </div> <h1> Sistema de levitación neumática con control PID </h1> <p> Identificación experimental, modelado dinámico y regulación de posición de una esfera mediante control PID discreto con prealimentación y estrategia Anti-Windup. </p> <p> Instituto Tecnológico Metropolitano — ITM <br> Ingeniería Electrónica · 2026 </p> </div> <img src="/academic_website/assets/img/levitacion_montaje.jpg" alt="Montaje experimental de la planta de levitación neumática"> </section> <div class="lv-metrics"> <div class="lv-metric"> <strong>92,48 %</strong> Ajuste del modelo </div> <div class="lv-metric"> <strong>4,8 %</strong> Sobreimpulso reportado </div> <div class="lv-metric"> <strong>2,9 s</strong> Tiempo de establecimiento </div> <div class="lv-metric"> <strong>±2 mm</strong> Error estacionario reportado </div> <div class="lv-metric"> <strong>50 Hz</strong> Frecuencia de muestreo </div> <div class="lv-metric"> <strong>350–550 mm</strong> Rango operativo </div> </div> <section class="lv-section"> <h2>Descripción del proyecto</h2> <p> El proyecto consiste en la identificación experimental y el control automático de una planta de levitación neumática tipo Ball and Tube. </p> <p> La posición vertical de una esfera se regula mediante el flujo de aire generado por un soplador, utilizando un sensor de distancia VL53L0X y un controlador digital implementado en Arduino. </p> <p> Debido al comportamiento no lineal de la planta, se empleó una metodología de identificación experimental alrededor de un punto de operación, obteniendo modelos dinámicos de primer y segundo orden. </p> </section> <section class="lv-section"> <h2>Equipo de trabajo</h2> <div class="lv-grid"> <div class="lv-card"> <h3>Jhonnathan Franco Martínez</h3> <p>Integrante del proyecto de control automático.</p> </div> <div class="lv-card"> <h3>Aldrink Gonzalez</h3> <p>Integrante del proyecto de control automático.</p> </div> </div> </section> <section class="lv-section"> <h2>Arquitectura del sistema de control</h2> <div class="lv-flow"> <div class="lv-block">Referencia de altura</div> <span class="lv-arrow">→</span> <div class="lv-block">PID + Bias</div> <span class="lv-arrow">→</span> <div class="lv-block">PWM y L298N</div> <span class="lv-arrow">→</span> <div class="lv-block">Planta neumática</div> </div> <div class="lv-note"> <strong>Realimentación:</strong> El sensor VL53L0X mide la posición de la esfera y proporciona la variable de proceso al controlador digital, cerrando el lazo de control. </div> </section> <section class="lv-section"> <h2>Hardware e instrumentación</h2> <div style="overflow-x:auto;"> <table class="lv-table"> <thead> <tr> <th>Componente</th> <th>Especificación</th> </tr> </thead> <tbody> <tr> <td>Plataforma de control</td> <td>Arduino / ATmega328P según informe</td> </tr> <tr> <td>Sensor de distancia</td> <td>VL53L0X — Time of Flight</td> </tr> <tr> <td>Comunicación del sensor</td> <td>I2C</td> </tr> <tr> <td>Resolución nominal</td> <td>1 mm</td> </tr> <tr> <td>Etapa de potencia</td> <td>L298N</td> </tr> <tr> <td>Actuador</td> <td>Soplador radial de 12 V</td> </tr> <tr> <td>Periodo de muestreo nominal</td> <td>20 ms</td> </tr> <tr> <td>Altura del tubo</td> <td>1 m</td> </tr> <tr> <td>Punto de operación</td> <td>470 mm aproximadamente</td> </tr> <tr> <td>PWM de equilibrio</td> <td>59 unidades</td> </tr> </tbody> </table> </div> </section> <section class="lv-section"> <h2>Identificación experimental</h2> <p> Mediante ensayos en lazo abierto y adquisición de datos por comunicación serial, se caracterizó la respuesta dinámica de la planta alrededor de su punto de operación. </p> <div class="lv-card"> <h3>Respuesta al escalón</h3> <ul> <li>PWM inicial de equilibrio: 59.</li> <li>PWM aplicado durante el escalón: 61.</li> <li>Altura inicial aproximada: 470 mm.</li> <li>Altura final aproximada: 492 mm.</li> </ul> </div> <div class="lv-gallery" style="margin-top:20px;"> <figure> <a href="/academic_website/assets/img/levitacion_escalon.png" target="_blank" rel="noopener"> <img src="/academic_website/assets/img/levitacion_escalon.png" alt="Respuesta experimental al escalón" loading="lazy"> </a> <figcaption> Respuesta experimental en lazo abierto. </figcaption> </figure> <figure> <a href="/academic_website/assets/img/levitacion_modelos.png" target="_blank" rel="noopener"> <img src="/academic_website/assets/img/levitacion_modelos.png" alt="Comparación de modelos dinámicos" loading="lazy"> </a> <figcaption> Comparación de los modelos identificados. </figcaption> </figure> </div> </section> <section class="lv-section"> <h2>Modelado matemático</h2> <div class="lv-card"> <h3>Modelo de primer orden con retardo</h3> <div class="lv-equation"> G₁(s) = [8,13 / (0,81s + 1)] · e<sup>−0,52s</sup> </div> <p> Modelo FOPDT identificado experimentalmente mediante MATLAB. </p> </div> <div class="lv-card" style="margin-top:18px;"> <h3>Modelo de segundo orden con retardo</h3> <div class="lv-equation"> G₂(s) = [46,83 / (s² + 4,52s + 5,76)] · e<sup>−0,52s</sup> </div> <p> Modelo SOPDT seleccionado por presentar un mejor ajuste respecto a los datos experimentales. </p> </div> <div style="overflow-x:auto; margin-top:20px;"> <table class="lv-table"> <thead> <tr> <th>Modelo</th> <th>Ajuste FIT</th> <th>RMSE</th> </tr> </thead> <tbody> <tr> <td>Primer orden</td> <td>84,15 %</td> <td>3,12 mm</td> </tr> <tr> <td>Segundo orden</td> <td>92,48 %</td> <td>1,45 mm</td> </tr> </tbody> </table> </div> </section> <section class="lv-section"> <h2>Diseño del controlador PID</h2> <p> Se implementó un controlador PID discreto complementado con una prealimentación estática que proporciona el esfuerzo nominal necesario para mantener la esfera suspendida. </p> <div class="lv-equation"> u[k] = PWM<sub>BIAS</sub> + K<sub>p</sub>e[k] + K<sub>i</sub>I[k] + K<sub>d</sub>D[k] </div> <div class="lv-grid"> <div class="lv-card"> <h3>Ganancias finales</h3> <ul> <li>Kp = 0,8</li> <li>Ki = 0,05</li> <li>Kd = 0,3</li> <li>PWM BIAS = 59</li> </ul> </div> <div class="lv-card"> <h3>Estrategias implementadas</h3> <ul> <li>Prealimentación estática.</li> <li>Anti-Windup por limitación integral.</li> <li>Filtrado de la variable de proceso.</li> <li>Derivada sobre la posición medida.</li> <li>Saturación de la señal de control.</li> </ul> </div> </div> </section> <section class="lv-section"> <h2>Resultados experimentales</h2> <div style="overflow-x:auto;"> <table class="lv-table"> <thead> <tr> <th>Indicador de desempeño</th> <th>Valor reportado</th> </tr> </thead> <tbody> <tr> <td>Sobreimpulso máximo</td> <td>4,8 %</td> </tr> <tr> <td>Tiempo de establecimiento</td> <td>2,9 s</td> </tr> <tr> <td>Tiempo de subida</td> <td>1,1 s</td> </tr> <tr> <td>Error en estado estable</td> <td>±2 mm</td> </tr> <tr> <td>Recuperación ante perturbaciones</td> <td>3,2 s</td> </tr> <tr> <td>Rango operativo de referencia</td> <td>350–550 mm</td> </tr> </tbody> </table> </div> <div class="lv-note"> <strong>Alcance experimental:</strong> Los resultados corresponden a los ensayos documentados en el informe académico. Los modelos identificados representan la dinámica local de la planta y no constituyen una descripción lineal global del sistema. </div> </section> <section class="lv-section"> <h2>Documentación y código fuente</h2> <div class="lv-card"> <h3>Informe técnico completo</h3> <p> Identificación Experimental y Control PID con Prealimentación de una Planta de Levitación Neumática. </p> <p>El documento incluye:</p> <ul> <li>Descripción del montaje experimental.</li> <li>Modelado matemático de la planta.</li> <li>Identificación experimental en MATLAB.</li> <li>Diseño del controlador PID.</li> <li>Análisis de resultados.</li> <li>Código fuente de Arduino.</li> <li>Scripts de procesamiento en MATLAB.</li> <li>Comparación de modelos dinámicos.</li> </ul> <a class="lv-button" href="/academic_website/assets/pdf/informe_levitacion.pdf" target="_blank" rel="noopener"> Consultar informe y códigos PDF → </a> </div> </section> <section class="lv-section"> <h2>Tecnologías utilizadas</h2> <div class="lv-tags"> <span>Arduino</span> <span>C/C++</span> <span>MATLAB</span> <span>VL53L0X</span> <span>L298N</span> <span>Control PID</span> <span>Feedforward</span> <span>Anti-Windup</span> <span>System Identification</span> <span>Telemetría serial</span> </div> </section> <a class="lv-back" href="/academic_website/projects/"> ← Volver al catálogo de proyectos </a> </div> </article> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Jhonnathan Franco Martínez. Jhonnathan Franco Martínez · Medellín, Colombia. Sitio desarrollado con <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> y alojado en GitHub Pages. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/academic_website/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/academic_website/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/academic_website/assets/al_math/js/mathjax-setup.js"></script> <script src="/academic_website/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/academic_website/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/academic_website/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/academic_website/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/academic_website/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script async src="https://d1bxh8uas1mnw7.cloudfront.net/assets/embed.js"></script> <script async src="https://badge.dimensions.ai/badge.js"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/academic_website/assets/al_img_tools/js/zoom.js"></script> <script defer src="/academic_website/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/academic_website/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/academic_website/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-inicio",
+    title: "Inicio",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/academic_website/";
+    },
+  },{id: "nav-proyectos",
+          title: "Proyectos",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/academic_website/projects/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "This is a description of the page. You can modify it in '_pages/cv.md'. You can also change or remove the top pdf download button.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/academic_website/cv/";
+          },
+        },{id: "books-the-godfather",
+          title: 'The Godfather',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/academic_website/books/the_godfather/";
+            },},{id: "news-a-simple-inline-announcement",
+          title: 'A simple inline announcement.',
+          description: "",
+          section: "News",},{id: "news-a-long-announcement-with-details",
+          title: 'A long announcement with details',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/academic_website/news/announcement_2/";
+            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
+          title: 'A simple inline announcement with Markdown emoji! <img class="emoji" title=":sparkles:" alt=":sparkles:" src="https://github.githubassets.com/images/icons/emoji/unicode/2728.png" height="20" width="20"> <img class="emoji" title=":smile:" alt=":smile:" src="https://github.githubassets.com/images/icons/emoji/unicode/1f604.png" height="20" width="20">',
+          description: "",
+          section: "News",},{id: "projects-project-1",
+          title: 'project 1',
+          description: "with background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/1_project/";
+            },},{id: "projects-project-2",
+          title: 'project 2',
+          description: "a project with a background image and giscus comments",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/2_project/";
+            },},{id: "projects-project-3-with-very-long-name",
+          title: 'project 3 with very long name',
+          description: "a project that redirects to another website",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/3_project/";
+            },},{id: "projects-project-4",
+          title: 'project 4',
+          description: "another without an image",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/4_project/";
+            },},{id: "projects-project-5",
+          title: 'project 5',
+          description: "a project with a background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/5_project/";
+            },},{id: "projects-project-6",
+          title: 'project 6',
+          description: "a project with no image",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/6_project/";
+            },},{id: "projects-project-7",
+          title: 'project 7',
+          description: "with background image",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/7_project/";
+            },},{id: "projects-project-8",
+          title: 'project 8',
+          description: "an other project with a background image and giscus comments",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/8_project/";
+            },},{id: "projects-project-9",
+          title: 'project 9',
+          description: "another project with an image 🎉",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/9_project/";
+            },},{id: "projects-convertidor-boost-75-w",
+          title: 'Convertidor Boost 75 W',
+          description: "Control digital en doble lazo para un convertidor Boost sincrónico",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/boost-75w/";
+            },},{id: "projects-juego-de-memoria-en-fpga",
+          title: 'Juego de memoria en FPGA',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/fpga-concentrese/";
+            },},{id: "projects-sistema-de-levitación-neumática",
+          title: 'Sistema de levitación neumática',
+          description: "",
+          section: "Projects",handler: () => {
+              window.location.href = "/academic_website/projects/levitacion-neumatica/";
+            },},{id: "teachings-data-science-fundamentals",
+          title: 'Data Science Fundamentals',
+          description: "This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/academic_website/teachings/data-science-fundamentals/";
+            },},{id: "teachings-introduction-to-machine-learning",
+          title: 'Introduction to Machine Learning',
+          description: "This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.",
+          section: "Teachings",handler: () => {
+              window.location.href = "/academic_website/teachings/introduction-to-machine-learning/";
+            },},{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/academic_website/assets/pdf/example_pdf.pdf", "_blank");
+        },
+      },{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%79%6F%75@%65%78%61%6D%70%6C%65.%63%6F%6D", "_blank");
+        },
+      },{
+        id: 'social-inspire',
+        title: 'Inspire HEP',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://inspirehep.net/authors/1010907", "_blank");
+        },
+      },{
+        id: 'social-rss',
+        title: 'RSS Feed',
+        section: 'Socials',
+        handler: () => {
+          window.open("/academic_website/feed.xml", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=qc6CJjYAAAAJ", "_blank");
+        },
+      },{
+        id: 'social-custom_social',
+        title: 'Custom_social',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.alberteinstein.com/", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/academic_website/assets/al_search/js/shortcut-key.js"></script> </body> </html>
