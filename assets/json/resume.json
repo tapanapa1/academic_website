@@ -1,221 +1,330 @@
 {
   "basics": {
-    "name": "Albert Einstein",
-    "label": "Scientist",
+    "name": "Jhonnathan Franco Martínez",
+    "label": "Tecnólogo en Electrónica | Ingeniería Electrónica en curso",
     "image": "",
-    "email": "einstein@example.com",
-    "phone": "(912) 123-4567",
-    "summary": "A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time",
+    "email": "compbios@gmail.com",
+    "summary": "Tecnólogo en Electrónica y estudiante de último semestre de Ingeniería Electrónica del Instituto Tecnológico Metropolitano (ITM), con más de 15 años de trayectoria profesional en el sector de las telecomunicaciones. Experiencia en gestión, despliegue, certificación y mantenimiento de infraestructura de fibra óptica, redes FTTH, FTTx, GPON y redes troncales. Competencias en supervisión técnica, coordinación de proyectos, diagnóstico de fallas y aseguramiento de calidad. Formación en electrónica de potencia, sistemas embebidos, diseño digital y control automático.",
     "location": {
-      "address": "2712 Broadway St",
-      "postalCode": "CA 94115",
-      "city": "San Francisco",
-      "countryCode": "US",
-      "region": "California"
+      "city": "Bello",
+      "countryCode": "CO",
+      "region": "Antioquia"
     },
-    "profiles": []
+    "profiles": [
+      {
+        "network": "GitHub",
+        "username": "tapanapa1",
+        "url": "https://github.com/tapanapa1"
+      }
+    ]
   },
   "work": [
     {
-      "name": "Institute for Advanced Study, Princeton University",
-      "position": "Professor of Theoretical Physics",
-      "location": "Princeton University, NJ",
-      "startDate": "1933-01-01",
-      "endDate": "1955-01-01",
-      "summary": "Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.",
-      "highlights": ["Relativity", "Description 2."]
+      "name": "VC Ingeniería y Construcción",
+      "position": "Coordinador Técnico",
+      "startDate": "2025-07",
+      "endDate": "2026-03",
+      "summary": "Coordinación técnica de proyectos de infraestructura eléctrica y telecomunicaciones.",
+      "highlights": [
+        "Coordinación de proyectos de cableado estructurado.",
+        "Instalaciones eléctricas y sistemas de videovigilancia.",
+        "Instalación de redes de fibra óptica troncal y última milla.",
+        "Supervisión de personal técnico.",
+        "Seguimiento de cronogramas y ejecución de proyectos."
+      ]
     },
     {
-      "name": "California Institute of Technology",
-      "position": "Visiting Professor",
-      "location": "Pasadena, California, US",
-      "startDate": "1933-01-01",
-      "endDate": "1933-01-01",
-      "summary": "",
-      "highlights": ["Description 1.", "Description 2."]
+      "name": "DRYMR",
+      "position": "Técnico Empalmador de Fibra Óptica",
+      "startDate": "2024-01",
+      "endDate": "2025-07",
+      "summary": "Ejecución de proyectos de infraestructura de fibra óptica para el cliente UFINET.",
+      "highlights": [
+        "Empalmes de fibra óptica en redes troncales y de distribución.",
+        "Certificación de enlaces ópticos.",
+        "Instalación de redes troncales y de última milla.",
+        "Manejo de equipos OTDR y Power Meter."
+      ]
     },
     {
-      "name": "Kaiser Wilhelm Institute for Physics",
-      "position": "Director",
-      "location": "Berlin, Germany",
-      "startDate": "1917-01-01",
-      "endDate": "1933-01-01",
-      "summary": "",
-      "highlights": []
+      "name": "LYTEICA S.A.S.",
+      "position": "Supervisor de Instalaciones de Fibra Óptica",
+      "startDate": "2022-10",
+      "endDate": "2023-12",
+      "summary": "Supervisión de cuadrillas técnicas en proyectos de instalación de fibra óptica para UFINET.",
+      "highlights": [
+        "Coordinación de personal técnico.",
+        "Supervisión de instalaciones de infraestructura FTTx.",
+        "Verificación de calidad en instalaciones de red."
+      ]
     },
     {
-      "name": "Karl-Ferdinand University",
-      "position": "Professor of Theoretical Physics",
-      "location": "Prague, Czechoslovakia",
-      "startDate": "1911-01-01",
-      "endDate": "1917-01-01",
-      "summary": "",
-      "highlights": []
+      "name": "Unión Eléctrica",
+      "position": "Supervisor de Mantenimiento de Fibra Óptica",
+      "location": "Antioquia, Colombia",
+      "startDate": "2020-01",
+      "endDate": "2022-10",
+      "summary": "Supervisión y coordinación de cuadrillas de mantenimiento de infraestructura de fibra óptica.",
+      "highlights": [
+        "Coordinación de mantenimiento preventivo y correctivo.",
+        "Diagnóstico de fallas en enlaces de fibra óptica.",
+        "Gestión de personal técnico en campo.",
+        "Mantenimiento preventivo y correctivo de nodos."
+      ]
     },
     {
-      "name": "University of Zurich",
-      "position": "Associate Professor of Theoretical Physics",
-      "location": "Zurich, Switzerland",
-      "startDate": "1909-01-01",
-      "endDate": "1911-01-01",
-      "summary": "",
-      "highlights": []
-    }
-  ],
-  "volunteer": [
+      "name": "Línea Comunicaciones S.A.S.",
+      "position": "Supervisor / Coordinador de Telecomunicaciones",
+      "startDate": "2012-01",
+      "endDate": "2020-08",
+      "summary": "Desempeño de funciones técnicas, supervisión y coordinación de proyectos de telecomunicaciones para diferentes operadores.",
+      "highlights": [
+        "Empalmería de fibra óptica.",
+        "Certificación de enlaces mediante OTDR.",
+        "Instalación de routers y switches de última milla.",
+        "Supervisión de instalaciones FTTx para CenturyLink, C&W y MediaCommerce.",
+        "Supervisión de nodos e infraestructura para CenturyLink.",
+        "Coordinación de mantenimiento preventivo y correctivo de redes de fibra óptica.",
+        "Coordinación de instalaciones de fibra óptica para C&W.",
+        "Coordinación de actualización de datáfonos para Redeban."
+      ]
+    },
     {
-      "organization": "People's Climate March",
-      "location": "Zurich, Switzerland",
-      "position": "Lead Organizer",
-      "startDate": "2014-04-01",
-      "endDate": "2015-07-01",
-      "summary": "Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.",
-      "highlights": ["Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march.", "Men of the year 2014 by Time magazine"]
+      "name": "FUREL S.A.S.",
+      "position": "Oficial de Telecomunicaciones",
+      "startDate": "2009-02",
+      "endDate": "2010-12",
+      "summary": "Instalación y mantenimiento de infraestructura de telecomunicaciones.",
+      "highlights": [
+        "Liderazgo de cuadrillas técnicas.",
+        "Empalmería de redes de fibra óptica.",
+        "Instalación y mantenimiento de infraestructura de telecomunicaciones."
+      ]
+    },
+    {
+      "name": "INGELECTRICA S.A.",
+      "position": "Oficial de Telecomunicaciones",
+      "startDate": "2008-07",
+      "endDate": "2009-02",
+      "summary": "Actividades técnicas de instalación y mantenimiento de redes.",
+      "highlights": [
+        "Empalmería de fibra óptica.",
+        "Instalación y mantenimiento de redes de telecomunicaciones."
+      ]
     }
   ],
   "education": [
     {
-      "institution": "University of Zurich",
-      "location": "Zurich, Switzerland",
-      "url": "https://www.uzh.ch/",
-      "area": "Physics",
-      "studyType": "PhD",
-      "startDate": "1900-01-01",
-      "endDate": "1905-01-01",
+      "institution": "Instituto Tecnológico Metropolitano - ITM",
+      "location": "Medellín, Colombia",
+      "url": "https://www.itm.edu.co/",
+      "area": "Ingeniería Electrónica",
+      "studyType": "Pregrado - Último semestre",
       "score": "",
-      "courses": ["Theory of Relativity"],
-      "highlights": ["Description 1.", "Description 2."]
+      "courses": [
+        "Electrónica de potencia",
+        "Control automático",
+        "Diseño digital",
+        "Sistemas embebidos",
+        "Máquinas eléctricas"
+      ],
+      "highlights": [
+        "Formación académica en curso.",
+        "Desarrollo de proyectos de diseño, simulación e implementación electrónica."
+      ]
     },
     {
-      "institution": "Eidgenössische Technische Hochschule",
-      "location": "Zurich, Switzerland",
-      "area": "Physics",
-      "studyType": "Federal teaching diploma",
-      "startDate": "1896-01-01",
-      "endDate": "1900-01-01",
+      "institution": "Instituto Tecnológico Metropolitano - ITM",
+      "location": "Medellín, Colombia",
+      "url": "https://www.itm.edu.co/",
+      "area": "Electrónica",
+      "studyType": "Tecnólogo en Electrónica",
       "score": "",
       "courses": [],
-      "highlights": ["Description 1.", "Description 2."]
-    }
-  ],
-  "awards": [
-    {
-      "title": "Nobel Prize in Physics",
-      "date": "1921-11-01",
-      "awarder": "Royal Swedish Academy of Sciences",
-      "url": "https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/",
-      "summary": "The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'"
+      "highlights": [
+        "Título académico obtenido."
+      ]
     },
     {
-      "title": "Max Planck Medal",
-      "date": "2029-01-01",
-      "awarder": "German Physical Society",
-      "summary": ""
-    }
-  ],
-  "certificates": [
-    {
-      "name": "Machine Learning",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-location-dot"
-    },
-    {
-      "name": "Quantum Computing",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-tag"
-    },
-    {
-      "name": "Quantum Information",
-      "date": "2018-01-01",
-      "issuer": "Stanford University",
-      "icon": "fa-solid fa-envelope"
-    }
-  ],
-  "publications": [
-    {
-      "name": "Zur Elektrodynamik bewegter Körper",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-06-30",
-      "url": "https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies",
-      "summary": "It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source."
-    },
-    {
-      "name": "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1905-03-18",
-      "url": "https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt",
-      "summary": "In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921."
-    },
-    {
-      "name": "Die Grundlage der allgemeinen Relativitätstheorie",
-      "publisher": "Annalen der Physik",
-      "releaseDate": "1916-03-20",
-      "url": "https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie",
-      "summary": "The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914)."
+      "institution": "Liceo Maestro Pedro Nel Gómez",
+      "location": "Medellín, Colombia",
+      "area": "Electricidad y Electrónica",
+      "studyType": "Bachiller Técnico",
+      "score": "",
+      "courses": [],
+      "highlights": []
     }
   ],
   "skills": [
     {
-      "name": "Physics",
-      "level": "Master",
-      "icon": "fa-solid fa-hashtag",
+      "name": "Telecomunicaciones",
+      "level": "Experiencia profesional",
+      "icon": "fa-solid fa-network-wired",
       "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
+        "Fibra óptica",
+        "FTTH",
+        "FTTx",
+        "GPON",
+        "Redes troncales",
+        "Redes de acceso",
+        "Última milla",
+        "ODF",
+        "Cajas de empalme",
+        "Cableado estructurado"
+      ]
+    },
+    {
+      "name": "Instrumentación y diagnóstico",
+      "level": "Experiencia profesional",
+      "icon": "fa-solid fa-wave-square",
+      "keywords": [
+        "OTDR",
+        "Power Meter",
+        "Certificación de enlaces ópticos",
+        "Empalmería de fibra óptica",
+        "Diagnóstico de fallas",
+        "Mantenimiento preventivo",
+        "Mantenimiento correctivo"
+      ]
+    },
+    {
+      "name": "Gestión y coordinación de proyectos",
+      "level": "Experiencia profesional",
+      "icon": "fa-solid fa-users",
+      "keywords": [
+        "Supervisión de cuadrillas",
+        "Coordinación de personal técnico",
+        "Seguimiento de cronogramas",
+        "Aseguramiento de calidad",
+        "Gestión de infraestructura",
+        "Liderazgo técnico"
+      ]
+    },
+    {
+      "name": "Electrónica de potencia",
+      "level": "Formación y desarrollo experimental",
+      "icon": "fa-solid fa-bolt",
+      "keywords": [
+        "Convertidores DC-DC",
+        "Convertidores Boost",
+        "Inversores",
+        "PWM",
+        "Circuitos electrónicos",
+        "PCB",
+        "PSIM"
+      ]
+    },
+    {
+      "name": "Sistemas embebidos",
+      "level": "Formación y desarrollo experimental",
+      "icon": "fa-solid fa-microchip",
+      "keywords": [
+        "ESP32",
+        "Arduino",
+        "C/C++",
+        "Microcontroladores",
+        "Sensores",
+        "Adquisición de señales",
+        "Comunicación I2C"
+      ]
+    },
+    {
+      "name": "Diseño digital",
+      "level": "Formación y desarrollo experimental",
+      "icon": "fa-solid fa-code",
+      "keywords": [
+        "FPGA",
+        "VHDL",
+        "AMD Vivado",
+        "Máquinas de estados",
+        "FSM",
+        "ASM",
+        "LFSR",
+        "VGA"
+      ]
+    },
+    {
+      "name": "Control automático",
+      "level": "Formación y desarrollo experimental",
+      "icon": "fa-solid fa-gears",
+      "keywords": [
+        "MATLAB",
+        "Simulink",
+        "Modelado matemático",
+        "Identificación de sistemas",
+        "Control PI",
+        "Control PID",
+        "Control en cascada",
+        "Feedforward",
+        "Anti-Windup"
       ]
     }
   ],
   "languages": [
     {
-      "language": "German",
-      "fluency": "Native speaker",
-      "icon": ""
-    },
-    {
-      "language": "English",
-      "fluency": "Fluent",
+      "language": "Español",
+      "fluency": "Nativo",
       "icon": ""
     }
   ],
   "interests": [
     {
-      "name": "Physics",
-      "icon": "fa-solid fa-tag",
+      "name": "Ingeniería Electrónica",
+      "icon": "fa-solid fa-microchip",
       "keywords": [
-        "Quantum Mechanics",
-        "Quantum Computing",
-        "Quantum Information",
-        "Quantum Cryptography",
-        "Quantum Communication",
-        "Quantum Teleportation"
+        "Electrónica de potencia",
+        "Sistemas embebidos",
+        "Control automático",
+        "Automatización",
+        "Diseño digital",
+        "Desarrollo tecnológico"
       ]
-    }
-  ],
-  "references": [
-    {
-      "name": "Professor John Doe",
-      "icon": "fa-solid fa-laptop",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit."
-    },
-    {
-      "name": "Professor Jane Smith",
-      "icon": "fa-solid fa-thumbtack",
-      "reference": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit."
     }
   ],
   "projects": [
     {
-      "name": "Quantum Computing",
-      "summary": "Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.",
-      "highlights": ["Quantum Teleportation", "Quantum Cryptography"],
-      "startDate": "2018-01-01",
-      "endDate": "2018-01-01"
+      "name": "Convertidor DC-DC Boost sincrónico de 75 W",
+      "summary": "Diseño e implementación de un sistema de control digital en doble lazo para un convertidor elevador de 12 V a 36 V.",
+      "highlights": [
+        "Modelado matemático del convertidor.",
+        "Diseño de controladores PI en cascada.",
+        "Implementación de control digital mediante ESP32.",
+        "Simulación y pruebas experimentales."
+      ],
+      "startDate": "2026",
+      "endDate": "2026",
+      "url": "https://tapanapa1.github.io/academic_website/projects/boost-75w/"
+    },
+    {
+      "name": "Juego de memoria Concéntrese en FPGA",
+      "summary": "Diseño e implementación de un sistema digital interactivo mediante VHDL sobre una plataforma FPGA Nexys A7 con interfaz VGA.",
+      "highlights": [
+        "Máquinas de estados finitos.",
+        "Generación pseudoaleatoria mediante LFSR.",
+        "Diseño modular en VHDL.",
+        "Implementación y pruebas mediante AMD Vivado."
+      ],
+      "startDate": "2026",
+      "endDate": "2026",
+      "url": "https://tapanapa1.github.io/academic_website/projects/fpga-concentrese/"
+    },
+    {
+      "name": "Sistema de levitación neumática",
+      "summary": "Identificación experimental, modelado matemático y control PID con prealimentación para la regulación de posición de una esfera mediante flujo de aire.",
+      "highlights": [
+        "Identificación experimental de sistemas dinámicos.",
+        "Modelado y simulación mediante MATLAB.",
+        "Implementación de control PID discreto.",
+        "Instrumentación mediante Arduino y VL53L0X."
+      ],
+      "startDate": "2026",
+      "endDate": "2026",
+      "url": "https://tapanapa1.github.io/academic_website/projects/levitacion-neumatica/"
     }
-  ]
+  ],
+  "references": [],
+  "volunteer": [],
+  "awards": [],
+  "certificates": [],
+  "publications": []
 }
