@@ -1,189 +1,217 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Jhonnathan Franco Martínez
+  label: Tecnólogo en Electrónica | Ingeniería Electrónica en curso
+  email: compbios@gmail.com
+  location: Bello, Antioquia, Colombia
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: >
+    Tecnólogo en Electrónica y estudiante de último semestre de
+    Ingeniería Electrónica del Instituto Tecnológico Metropolitano
+    (ITM), con más de 15 años de trayectoria profesional en el
+    sector de las telecomunicaciones. Experiencia en gestión,
+    despliegue, certificación y mantenimiento de infraestructura
+    de fibra óptica, redes FTTH, FTTx, GPON y redes troncales.
+    Competencias en supervisión técnica, coordinación de proyectos,
+    diagnóstico de fallas y aseguramiento de calidad.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
+      username: tapanapa1
 
   address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+    city: Bello
+    region: Antioquia
+    countryCode: CO
 
   sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+
+      - company: VC Ingeniería y Construcción
+        position: Coordinador Técnico
+        start_date: "2025-07"
+        end_date: "2026-03"
+        summary: Coordinación técnica de proyectos de infraestructura eléctrica y telecomunicaciones.
         highlights:
-          - Relativity
-          - Description 2.
+          - Coordinación de proyectos de cableado estructurado.
+          - Instalaciones eléctricas y sistemas de videovigilancia.
+          - Instalación de redes de fibra óptica troncal y última milla.
+          - Supervisión de personal técnico.
+          - Seguimiento de cronogramas y ejecución de proyectos.
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: DRYMR
+        position: Técnico Empalmador de Fibra Óptica
+        start_date: "2024-01"
+        end_date: "2025-07"
+        summary: Proyectos de infraestructura de fibra óptica para UFINET.
         highlights:
-          - Description 1.
-          - Description 2.
+          - Empalmes de fibra óptica en redes troncales y de distribución.
+          - Certificación de enlaces ópticos.
+          - Instalación de redes troncales y última milla.
+          - Manejo de OTDR y Power Meter.
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: LYTEICA S.A.S.
+        position: Supervisor de Instalaciones de Fibra Óptica
+        start_date: "2022-10"
+        end_date: "2023-12"
+        summary: Supervisión de instalaciones de fibra óptica para UFINET.
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - Coordinación de cuadrillas técnicas.
+          - Supervisión de infraestructura FTTx.
+          - Verificación de calidad en instalaciones de red.
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - company: Unión Eléctrica
+        position: Supervisor de Mantenimiento de Fibra Óptica
+        location: Antioquia, Colombia
+        start_date: "2020-01"
+        end_date: "2022-10"
+        highlights:
+          - Coordinación de mantenimiento preventivo y correctivo.
+          - Diagnóstico de fallas en enlaces de fibra óptica.
+          - Gestión de personal técnico en campo.
+          - Mantenimiento preventivo y correctivo de nodos.
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - company: Línea Comunicaciones S.A.S.
+        position: Supervisor / Coordinador de Telecomunicaciones
+        start_date: "2012-01"
+        end_date: "2020-08"
+        summary: Funciones técnicas, supervisión y coordinación de proyectos para diferentes operadores de telecomunicaciones.
+        highlights:
+          - Empalmería de fibra óptica.
+          - Certificación de enlaces mediante OTDR.
+          - Instalación de routers y switches de última milla.
+          - Supervisión de instalaciones FTTx para CenturyLink, C&W y MediaCommerce.
+          - Supervisión de nodos e infraestructura para CenturyLink.
+          - Coordinación de mantenimiento preventivo y correctivo de redes ópticas.
+          - Coordinación de instalaciones de fibra óptica para C&W.
+          - Coordinación de actualización de datáfonos para Redeban.
 
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+      - company: FUREL S.A.S.
+        position: Oficial de Telecomunicaciones
+        start_date: "2009-02"
+        end_date: "2010-12"
+        highlights:
+          - Liderazgo de cuadrillas técnicas.
+          - Empalmería de redes de fibra óptica.
+          - Instalación y mantenimiento de infraestructura de telecomunicaciones.
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
+      - company: INGELECTRICA S.A.
+        position: Oficial de Telecomunicaciones
+        start_date: "2008-07"
+        end_date: "2009-02"
+        highlights:
+          - Empalmería de fibra óptica.
+          - Instalación y mantenimiento de redes de telecomunicaciones.
 
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+    Education:
+
+      - institution: Instituto Tecnológico Metropolitano - ITM
+        location: Medellín, Colombia
+        url: https://www.itm.edu.co/
+        area: Ingeniería Electrónica
+        studyType: Pregrado
+        highlights:
+          - Último semestre.
+          - Formación académica en curso.
+          - Electrónica de potencia, sistemas embebidos, diseño digital y control automático.
+
+      - institution: Instituto Tecnológico Metropolitano - ITM
+        location: Medellín, Colombia
+        url: https://www.itm.edu.co/
+        area: Electrónica
+        studyType: Tecnólogo en Electrónica
+        highlights:
+          - Título académico obtenido.
+
+      - institution: Liceo Maestro Pedro Nel Gómez
+        area: Electricidad y Electrónica
+        studyType: Bachiller Técnico
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+
+      - name: Telecomunicaciones
+        level: Experiencia profesional
+        icon: fa-solid fa-network-wired
+        keywords: "Fibra óptica, FTTH, FTTx, GPON, redes troncales, última milla, ODF, cajas de empalme, cableado estructurado"
+
+      - name: Instrumentación y diagnóstico
+        level: Experiencia profesional
+        icon: fa-solid fa-wave-square
+        keywords: "OTDR, Power Meter, certificación de enlaces ópticos, empalmería, diagnóstico de fallas, mantenimiento preventivo y correctivo"
+
+      - name: Gestión de proyectos
+        level: Experiencia profesional
+        icon: fa-solid fa-users
+        keywords: "Supervisión de cuadrillas, coordinación técnica, liderazgo, seguimiento de cronogramas, aseguramiento de calidad"
+
+      - name: Electrónica de potencia
+        level: Formación académica y experimental
+        icon: fa-solid fa-bolt
+        keywords: "Convertidores DC-DC, Boost, inversores, PWM, PCB, PSIM"
+
+      - name: Sistemas embebidos
+        level: Formación académica y experimental
+        icon: fa-solid fa-microchip
+        keywords: "ESP32, Arduino, C/C++, microcontroladores, sensores, adquisición de señales"
+
+      - name: Diseño digital
+        level: Formación académica y experimental
+        icon: fa-solid fa-code
+        keywords: "FPGA, VHDL, AMD Vivado, FSM, ASM, LFSR, VGA"
+
+      - name: Control automático
+        level: Formación académica y experimental
+        icon: fa-solid fa-gears
+        keywords: "MATLAB, Simulink, modelado matemático, identificación de sistemas, PI, PID, control en cascada, Feedforward, Anti-Windup"
 
     Languages:
-      - name: German
-        summary: "Native speaker"
 
-      - name: English
-        summary: "Fluent"
+      - name: Español
+        summary: Nativo
 
     Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
 
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+      - name: Ingeniería Electrónica
+        icon: fa-solid fa-microchip
+        keywords: "Electrónica de potencia, sistemas embebidos, control automático, automatización, diseño digital y desarrollo tecnológico"
 
     Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
+
+      - name: Convertidor DC-DC Boost sincrónico de 75 W
+        start_date: "2026"
+        end_date: "2026"
+        summary: Diseño e implementación de un convertidor elevador de 12 V a 36 V con control digital en cascada.
+        url: https://tapanapa1.github.io/academic_website/projects/boost-75w/
         highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+          - Modelado matemático del convertidor.
+          - Diseño de controladores PI.
+          - Implementación mediante ESP32.
+          - Simulación y pruebas experimentales.
+
+      - name: Juego de memoria Concéntrese en FPGA
+        start_date: "2026"
+        end_date: "2026"
+        summary: Diseño e implementación de un sistema digital interactivo mediante VHDL y salida VGA.
+        url: https://tapanapa1.github.io/academic_website/projects/fpga-concentrese/
+        highlights:
+          - Máquinas de estados finitos.
+          - Generación pseudoaleatoria mediante LFSR.
+          - Diseño modular en VHDL.
+          - Implementación mediante AMD Vivado.
+
+      - name: Sistema de levitación neumática
+        start_date: "2026"
+        end_date: "2026"
+        summary: Identificación experimental y control PID con prealimentación de una planta de levitación neumática.
+        url: https://tapanapa1.github.io/academic_website/projects/levitacion-neumatica/
+        highlights:
+          - Identificación de sistemas dinámicos.
+          - Modelado y simulación mediante MATLAB.
+          - Implementación de control PID.
+          - Instrumentación mediante Arduino y VL53L0X.
 
     References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
 
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - name: Referencias laborales
+        icon: fa-solid fa-user
+        reference: Disponibles previa solicitud.
